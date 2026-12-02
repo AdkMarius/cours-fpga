@@ -56,6 +56,13 @@ extra_javascript:
 
 nav:
   - Home: index.md
+  - 0. Digital logic fundamentals:
+      - Overview: 00-digital-logic/index.md
+      - 0.1 Boolean algebra & Karnaugh: 00-digital-logic/boolean-algebra.md
+      - 0.2 Numbers and codes: 00-digital-logic/numbers-codes.md
+      - 0.3 Combinational logic: 00-digital-logic/combinational.md
+      - 0.4 Sequential logic (flip-flops): 00-digital-logic/sequential.md
+      - 0.5 Counters, registers, memories: 00-digital-logic/counters-registers.md
   - 1. FPGA & VHDL introduction: 01-fpga-intro.md
   - 2. VHDL basics:
       - Overview: 02-vhdl-basics/index.md

@@ -6,12 +6,12 @@ A beginner-friendly summary of the ESIEA module **"Conception de composants prog
 
 | # | Page | Status |
 |---|---|---|
+| 0 | [Digital logic fundamentals: Boolean algebra, numbers, gates, hazards, flip-flops, counters](00-digital-logic/index.md) (prerequisites) | ✅ |
 | 1 | [FPGA & VHDL introduction](01-fpga-intro.md) | ✅ |
 | 2 | [VHDL basics: structure, concurrent statements, processes, simulation](02-vhdl-basics/index.md) | ✅ |
 | 3 | [VHDL types: std_logic, numeric_std, conversions, arrays, memories](03-types/index.md) | ✅ |
 | 4 | [Advanced: generics, generate, FSMs, synchronous design rules, VHDL-2008](04-advanced/index.md) | ✅ |
-| 5 | GRAFCET | ⏳ |
-| 6 | DE1-SoC board & interfacing (UART…) | ⏳ |
+| 5 | DE1-SoC board & interfacing (UART…) | ⏳ |
 | – | Tools: Quartus Prime & ModelSim | ⏳ |
 | – | [Glossary FR ↔ EN](glossary.md) | 🚧 grows with each chapter |
 

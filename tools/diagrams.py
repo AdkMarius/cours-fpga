@@ -132,10 +132,10 @@ class Svg:
             self.text(x + w / 2, top - 8, label, size=12, anchor="middle", color=GREY)
         return ins, sel, (x + w, y)
 
-    def dff(self, x, y, label=None, w=78, h=86, reset=None, clk_neg=False, d_neg=False):
+    def dff(self, x, y, label=None, w=78, h=86, reset=None, clk_neg=False, d_neg=False, d_label="D"):
         """D flip-flop box, top-left (x, y). reset: None | 'async' | 'sync'."""
         self.rect(x, y, w, h, fill="#ffe1c4", stroke=ORANGE, width=1.8)
-        self.text(x + 8, y + 24, "D", color=ORANGE, bold=True)
+        self.text(x + 8, y + 24, d_label, color=ORANGE, bold=True, size=13 if len(d_label) < 3 else 11)
         self.text(x + w - 8, y + 24, "Q", anchor="end", color=ORANGE, bold=True)
         cy = y + 56
         self.wire((x, cy - 7), (x + 10, cy), (x, cy + 7), color=ORANGE)

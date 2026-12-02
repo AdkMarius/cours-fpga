@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 136" width="490" height="136" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="490" height="136" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <polygon points="28,63 42,63 50,70 42,77 28,77" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="23" y="75" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">e</text>
+    <polygon points="110,29 110,61 142,45" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <circle cx="146.5" cy="45" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <circle cx="80" cy="70" r="3.2" fill="#222"/>
+    <polyline points="50,70 80,70 80,45 110,45" fill="none" stroke="#222" stroke-width="1.6"/>
+    <text x="160" y="38" font-size="11" text-anchor="start" fill="#777">x = ē</text>
+    <path d="M190,48.0 L218.0,48.0 A22.0,22.0 0 0 1 218.0,92.0 L190,92.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <polyline points="151,45 175,45 175,55.3 190,62.666666666666664" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="80,70 80,84.7 190,77.33333333333333" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="290,63 304,63 312,70 304,77 290,77" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="317" y="75" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">s = e·ē</text>
+    <polyline points="240.0,70 290,70" fill="none" stroke="#222" stroke-width="1.6"/>
+  </g>
+</svg>
