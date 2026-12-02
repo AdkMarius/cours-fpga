@@ -157,10 +157,15 @@ class Svg:
             self.text(x + w / 2, y - 8, label, size=12, anchor="middle", color=GREY, bold=True)
         return {"d": d, "q": (x + w, y + 20), "clk": clk, "rst": rst}
 
-    def box(self, x, y, w, h, title, fill="#eef3ea", stroke=GREEN, pins_l=(), pins_r=(), size=13):
-        """Generic block with named pins. Returns dict pin -> coordinate."""
+    def box(self, x, y, w, h, title, fill="#eef3ea", stroke=GREEN, pins_l=(), pins_r=(), size=13,
+            title_pos="center"):
+        """Generic block with named pins. Returns dict pin -> coordinate.
+
+        title_pos: 'center' (inside) or 'above' (outside, above the box).
+        """
         self.rect(x, y, w, h, fill=fill, stroke=stroke, width=1.8)
-        self.text(x + w / 2, y + h / 2 + 5, title, anchor="middle", color=stroke, bold=True, size=size)
+        ty = y + h / 2 + 5 if title_pos == "center" else y - 8
+        self.text(x + w / 2, ty, title, anchor="middle", color=stroke, bold=True, size=size)
         pins = {}
         for i, p in enumerate(pins_l):
             py = y + h * (i + 1) / (len(pins_l) + 1)

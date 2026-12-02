@@ -109,7 +109,7 @@ BUS   : out std_logic_vector(7 downto 0);
 | `inout` | Bidirectional (input and output) |
 | `buffer` | Output that **can be read** inside. ⚠️ Not recommended for synthesis: use an internal signal instead |
 
-**Types** (more in [chapter 3](../03-types.md)):
+**Types** (more in [chapter 3](../03-types/index.md)):
 
 | Type | Size |
 |---|---|

@@ -173,7 +173,7 @@ with SEL select
 ```
 
 > [!IMPORTANT]
-> **Why `when others` is needed even though SEL "can only be 0 or 1".** `std_logic` has **9 values**: `'U' 'X' '0' '1' 'Z' 'W' 'L' 'H' '-'` (see [chapter 3](../03-types.md)). Every possible value of the selector must be covered, and `others` covers the 7 remaining ones.
+> **Why `when others` is needed even though SEL "can only be 0 or 1".** `std_logic` has **9 values**: `'U' 'X' '0' '1' 'Z' 'W' 'L' 'H' '-'` (see [chapter 3](../03-types/std-logic.md)). Every possible value of the selector must be covered, and `others` covers the 7 remaining ones.
 
 ### 2-to-1 mux, version 2: "don't care"
 

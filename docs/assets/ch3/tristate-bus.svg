@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 226" width="650" height="226" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="650" height="226" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <polygon points="38,23 52,23 60,30 52,37 38,37" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="33" y="35" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">ENB1</text>
+    <polygon points="38,73 52,73 60,80 52,87 38,87" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="33" y="85" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">D1</text>
+    <polygon points="38,113 52,113 60,120 52,127 38,127" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="33" y="125" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">ENB2</text>
+    <polygon points="38,163 52,163 60,170 52,177 38,177" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="33" y="175" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">D2</text>
+    <polygon points="150,64 150,96 182,80" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <text x="144" y="66" font-size="11" text-anchor="end" fill="#777">BUSS~1</text>
+    <text x="172" y="68" font-size="10" text-anchor="start" fill="#777">OE</text>
+    <polygon points="150,154 150,186 182,170" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <text x="144" y="156" font-size="11" text-anchor="end" fill="#777">BUSS~0</text>
+    <text x="172" y="158" font-size="10" text-anchor="start" fill="#777">OE</text>
+    <polyline points="60,80 150,80" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="60,170 150,170" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="60,30 166,30 166,72" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="60,120 166,120 166,162" fill="none" stroke="#222" stroke-width="1.6"/>
+    <rect x="280" y="80" width="100" height="80" rx="0" fill="#c9e6df" stroke="#2e7d32" stroke-width="1.8"/>
+    <text x="330.0" y="72" font-size="12" text-anchor="middle" fill="#2e7d32" font-weight="bold">TRI BUS</text>
+    <text x="285" y="110.66666666666667" font-size="11" text-anchor="start" fill="#2e7d32">IN0</text>
+    <text x="285" y="137.33333333333334" font-size="11" text-anchor="start" fill="#2e7d32">IN1</text>
+    <text x="375" y="124.0" font-size="11" text-anchor="end" fill="#2e7d32">OUT</text>
+    <polyline points="182,80 240,80 240,106.66666666666667 280,106.66666666666667" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="182,170 240,170 240,133.33333333333334 280,133.33333333333334" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="430,113 444,113 452,120 444,127 430,127" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="457" y="125" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">BUSS</text>
+    <polyline points="380,120.0 430,120" fill="none" stroke="#222" stroke-width="1.6"/>
+    <text x="260" y="205" font-size="11" text-anchor="middle" fill="#777" font-style="italic">BUSS has TWO drivers → its type must be resolved (std_logic)</text>
+  </g>
+</svg>

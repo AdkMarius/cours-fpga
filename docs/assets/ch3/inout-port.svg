@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 241" width="690" height="241" font-family="Helvetica, Arial, sans-serif">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+  <rect width="690" height="241" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <rect x="20" y="40" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="46" y="40" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="72" y="40" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="98" y="40" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="124" y="40" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="20" y="64" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="46" y="64" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="72" y="64" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="98" y="64" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="124" y="64" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="20" y="88" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="46" y="88" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="72" y="88" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="98" y="88" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="124" y="88" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="20" y="112" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="46" y="112" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="72" y="112" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="98" y="112" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="124" y="112" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="20" y="136" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="46" y="136" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="72" y="136" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="98" y="136" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <rect x="124" y="136" width="26" height="24" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+    <text x="85" y="180" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">RAM</text>
+    <text x="270" y="30" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">Rd='1' and Wr='0'</text>
+    <line x1="170" y1="70" x2="300" y2="70" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="200" y="64" font-size="12" text-anchor="start" fill="#222" font-weight="bold">data_out</text>
+    <polygon points="300,54 300,86 332,70" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <text x="322" y="58" font-size="10" text-anchor="start" fill="#777">OE</text>
+    <polyline points="316,38 316,62" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="332,70 420,70" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="420" cy="70" r="3.2" fill="#222"/>
+    <polygon points="470,63 484,63 492,70 484,77 470,77" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="497" y="75" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">Data</text>
+    <polyline points="420,70 470,70" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="380,104 380,136 348,120" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <polyline points="420,70 420,120 380,120" fill="none" stroke="#222" stroke-width="1.6"/>
+    <line x1="348" y1="120" x2="172" y2="120" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="260" y="140" font-size="11" text-anchor="middle" fill="#777">written into the RAM</text>
+    <text x="440" y="115" font-size="12" text-anchor="start" fill="#2457a6" font-weight="bold">inout</text>
+    <text x="280" y="218" font-size="11" text-anchor="middle" fill="#777" font-style="italic">Reading: OE = 1, Data is an OUTPUT.  Writing: OE = 0, Data is an INPUT (driven from outside).</text>
+  </g>
+</svg>

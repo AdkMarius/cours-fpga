@@ -67,4 +67,12 @@ nav:
       - 2.6 Delta delay & variables: 02-vhdl-basics/delta-variables.md
       - 2.7 Simulation & testbenches: 02-vhdl-basics/simulation.md
       - Chapter summary: 02-vhdl-basics/summary.md
+  - 3. VHDL types:
+      - Overview: 03-types/index.md
+      - 3.1 Standard types: 03-types/standard-types.md
+      - 3.2 std_logic & std_logic_vector: 03-types/std-logic.md
+      - 3.3 Arithmetic with numeric_std: 03-types/numeric-std.md
+      - 3.4 Your own types: 03-types/custom-types.md
+      - 3.5 Arrays & memories: 03-types/arrays-memory.md
+      - Chapter summary: 03-types/summary.md
   - Glossary (FR ↔ EN): glossary.md

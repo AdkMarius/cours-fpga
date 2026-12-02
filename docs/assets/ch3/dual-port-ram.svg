@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 246" width="690" height="246" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="690" height="246" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <polygon points="58,18 72,18 80,25 72,32 58,32" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="53" y="30" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">Clock</text>
+    <polygon points="58,68 72,68 80,75 72,82 58,82" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="53" y="80" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">DataWr</text>
+    <polygon points="58,98 72,98 80,105 72,112 58,112" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="53" y="110" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">AddrRd</text>
+    <polygon points="58,128 72,128 80,135 72,142 58,142" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="53" y="140" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">AddrWr</text>
+    <polygon points="58,158 72,158 80,165 72,172 58,172" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="53" y="170" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">Wr</text>
+    <polygon points="58,193 72,193 80,200 72,207 58,207" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="53" y="205" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">Rd</text>
+    <rect x="150" y="50" width="140" height="140" rx="0" fill="#e3dcff" stroke="#5b3fb0" stroke-width="1.8"/>
+    <text x="220.0" y="42" font-size="13" text-anchor="middle" fill="#5b3fb0" font-weight="bold">RAM 16×8 (SYNC_RAM)</text>
+    <text x="155" y="77.33333333333333" font-size="11" text-anchor="start" fill="#5b3fb0">CLK</text>
+    <text x="155" y="100.66666666666666" font-size="11" text-anchor="start" fill="#5b3fb0">DATAIN</text>
+    <text x="155" y="124.0" font-size="11" text-anchor="start" fill="#5b3fb0">RADDR</text>
+    <text x="155" y="147.33333333333331" font-size="11" text-anchor="start" fill="#5b3fb0">WADDR</text>
+    <text x="155" y="170.66666666666669" font-size="11" text-anchor="start" fill="#5b3fb0">WE</text>
+    <text x="285" y="124.0" font-size="11" text-anchor="end" fill="#5b3fb0">DATAOUT</text>
+    <polyline points="80,75 120,75 120,96.66666666666666 150,96.66666666666666" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="80,105 120,105 120,120.0 150,120.0" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="80,135 120,135 120,143.33333333333331 150,143.33333333333331" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="80,165 120,165 120,166.66666666666669 150,166.66666666666669" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="80,25 130,25 130,73.33333333333333 150,73.33333333333333" fill="none" stroke="#222" stroke-width="1.6"/>
+    <rect x="360" y="80" width="90" height="90" rx="0" fill="#ffe1c4" stroke="#b35c00" stroke-width="1.8"/>
+    <text x="368" y="104" font-size="13" text-anchor="start" fill="#b35c00" font-weight="bold">D</text>
+    <text x="442" y="104" font-size="13" text-anchor="end" fill="#b35c00" font-weight="bold">Q</text>
+    <polyline points="360,129 370,136 360,143" fill="none" stroke="#b35c00" stroke-width="1.6"/>
+    <text x="374" y="140" font-size="11" text-anchor="start" fill="#b35c00">CLK</text>
+    <text x="405.0" y="72" font-size="12" text-anchor="middle" fill="#777" font-weight="bold">DataRd register</text>
+    <polyline points="290,120.0 330,120.0 330,100 360,100" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="130" cy="25" r="3.2" fill="#222"/>
+    <polyline points="130,25 340,25 340,136 360,136" fill="none" stroke="#222" stroke-width="1.6"/>
+    <text x="368" y="160" font-size="10" text-anchor="start" fill="#b35c00">ENA</text>
+    <polyline points="80,200 345,200 345,155 360,155" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="500,93 514,93 522,100 514,107 500,107" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="527" y="105" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">DataRd</text>
+    <polyline points="450,100 500,100" fill="none" stroke="#222" stroke-width="1.6"/>
+  </g>
+</svg>
