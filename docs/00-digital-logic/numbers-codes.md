@@ -112,7 +112,7 @@ A number with n decimal digits always takes 4n bits. BCD is used to drive **7-se
 
 ### Non-weighted codes
 
-**ASCII** (*American Standard Code for Information Interchange*): letters, digits and control characters on **7 bits** (128 symbols). In transmission the 8th bit is a **parity bit** or extends the table (accented letters: extended ASCII). Used for example in **UART** communication (chapter on interfacing).
+**ASCII** (*American Standard Code for Information Interchange*): letters, digits and control characters on **7 bits** (128 symbols). In transmission the 8th bit is a **parity bit** or extends the table (accented letters: extended ASCII). Used for example in **UART** communication ([5.2](../05-de1soc/serial.md)).
 
 **Gray code** (*code adjacent / cyclique*): **two consecutive values differ by only ONE bit**. When it also wraps around (15 → 0) it is **cyclic**.
 

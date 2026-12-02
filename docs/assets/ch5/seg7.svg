@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 246" width="700" height="246" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="700" height="246" fill="#ffffff"/>
+  <g transform="translate(30,8)">
+    <text x="110" y="18" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Segment names and HEXn bits</text>
+    <polygon points="86,50.0 92.0,44.0 128.0,44.0 134,50.0 128.0,56.0 92.0,56.0" fill="#eee" stroke="#bbb" stroke-width="1.2"/>
+    <text x="110.0" y="38.0" font-size="11" text-anchor="middle" fill="#222" font-weight="bold">a = [0]</text>
+    <polygon points="140.0,56 146.0,62.0 146.0,98.0 140.0,104 134.0,98.0 134.0,62.0" fill="#eee" stroke="#bbb" stroke-width="1.2"/>
+    <text x="158.0" y="85.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">b = [1]</text>
+    <polygon points="140.0,116 146.0,122.0 146.0,158.0 140.0,164 134.0,158.0 134.0,122.0" fill="#eee" stroke="#bbb" stroke-width="1.2"/>
+    <text x="158.0" y="145.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">c = [2]</text>
+    <polygon points="86,170.0 92.0,164.0 128.0,164.0 134,170.0 128.0,176.0 92.0,176.0" fill="#eee" stroke="#bbb" stroke-width="1.2"/>
+    <text x="110.0" y="192.0" font-size="11" text-anchor="middle" fill="#222" font-weight="bold">d = [3]</text>
+    <polygon points="80.0,116 86.0,122.0 86.0,158.0 80.0,164 74.0,158.0 74.0,122.0" fill="#eee" stroke="#bbb" stroke-width="1.2"/>
+    <text x="62.0" y="145.0" font-size="11" text-anchor="end" fill="#222" font-weight="bold">e = [4]</text>
+    <polygon points="80.0,56 86.0,62.0 86.0,98.0 80.0,104 74.0,98.0 74.0,62.0" fill="#eee" stroke="#bbb" stroke-width="1.2"/>
+    <text x="62.0" y="85.0" font-size="11" text-anchor="end" fill="#222" font-weight="bold">f = [5]</text>
+    <polygon points="86,110.0 92.0,104.0 128.0,104.0 134,110.0 128.0,116.0 92.0,116.0" fill="#eee" stroke="#bbb" stroke-width="1.2"/>
+    <text x="110.0" y="132.0" font-size="11" text-anchor="middle" fill="#222" font-weight="bold">g = [6]</text>
+    <text x="350" y="18" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Digit 2</text>
+    <polygon points="326,50.0 332.0,44.0 368.0,44.0 374,50.0 368.0,56.0 332.0,56.0" fill="#c62828" stroke="#8b1a1a" stroke-width="1.2"/>
+    <polygon points="380.0,56 386.0,62.0 386.0,98.0 380.0,104 374.0,98.0 374.0,62.0" fill="#c62828" stroke="#8b1a1a" stroke-width="1.2"/>
+    <polygon points="380.0,116 386.0,122.0 386.0,158.0 380.0,164 374.0,158.0 374.0,122.0" fill="#eee" stroke="#bbb" stroke-width="1.2"/>
+    <polygon points="326,170.0 332.0,164.0 368.0,164.0 374,170.0 368.0,176.0 332.0,176.0" fill="#c62828" stroke="#8b1a1a" stroke-width="1.2"/>
+    <polygon points="320.0,116 326.0,122.0 326.0,158.0 320.0,164 314.0,158.0 314.0,122.0" fill="#c62828" stroke="#8b1a1a" stroke-width="1.2"/>
+    <polygon points="320.0,56 326.0,62.0 326.0,98.0 320.0,104 314.0,98.0 314.0,62.0" fill="#eee" stroke="#bbb" stroke-width="1.2"/>
+    <polygon points="326,110.0 332.0,104.0 368.0,104.0 374,110.0 368.0,116.0 332.0,116.0" fill="#c62828" stroke="#8b1a1a" stroke-width="1.2"/>
+    <text x="350" y="200" font-size="12" text-anchor="middle" fill="#2457a6" font-weight="bold">HEX0 &lt;= "0100100"</text>
+    <text x="350" y="218" font-size="11" text-anchor="middle" fill="#777">g f e d c b a</text>
+    <text x="530" y="18" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Digit A</text>
+    <polygon points="506,50.0 512.0,44.0 548.0,44.0 554,50.0 548.0,56.0 512.0,56.0" fill="#c62828" stroke="#8b1a1a" stroke-width="1.2"/>
+    <polygon points="560.0,56 566.0,62.0 566.0,98.0 560.0,104 554.0,98.0 554.0,62.0" fill="#c62828" stroke="#8b1a1a" stroke-width="1.2"/>
+    <polygon points="560.0,116 566.0,122.0 566.0,158.0 560.0,164 554.0,158.0 554.0,122.0" fill="#c62828" stroke="#8b1a1a" stroke-width="1.2"/>
+    <polygon points="506,170.0 512.0,164.0 548.0,164.0 554,170.0 548.0,176.0 512.0,176.0" fill="#eee" stroke="#bbb" stroke-width="1.2"/>
+    <polygon points="500.0,116 506.0,122.0 506.0,158.0 500.0,164 494.0,158.0 494.0,122.0" fill="#c62828" stroke="#8b1a1a" stroke-width="1.2"/>
+    <polygon points="500.0,56 506.0,62.0 506.0,98.0 500.0,104 494.0,98.0 494.0,62.0" fill="#c62828" stroke="#8b1a1a" stroke-width="1.2"/>
+    <polygon points="506,110.0 512.0,104.0 548.0,104.0 554,110.0 548.0,116.0 512.0,116.0" fill="#c62828" stroke="#8b1a1a" stroke-width="1.2"/>
+    <text x="530" y="200" font-size="12" text-anchor="middle" fill="#2457a6" font-weight="bold">HEX0 &lt;= "0001000"</text>
+    <text x="530" y="218" font-size="11" text-anchor="middle" fill="#c62828">'0' = segment ON</text>
+  </g>
+</svg>

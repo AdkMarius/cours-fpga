@@ -66,7 +66,7 @@ General rule: to complement any expression, **complement every variable and swap
 | $x\cdot A + \overline{x}\cdot B + A\cdot B = x\cdot A + \overline{x}\cdot B$ | **consensus** |
 | $(x+A)(\overline{x}+B)(A+B) = (x+A)(\overline{x}+B)$ | consensus (dual) |
 
-The term $A\cdot B$ in the consensus relation is **redundant** for the logic value, but you will see in [0.3](combinational.md#hazards-aleas) that it is exactly what removes **hazards**.
+The term $A\cdot B$ in the consensus relation is **redundant** for the logic value, but you will see in [0.3](combinational.md) that it is exactly what removes **hazards**.
 
 ## Canonical forms (*formes canoniques*)
 

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 246" width="790" height="246" font-family="Helvetica, Arial, sans-serif">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+  <rect width="790" height="246" fill="#ffffff"/>
+  <g transform="translate(10,8)">
+    <text x="170" y="18" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Serial: 1 wire, bit after bit</text>
+    <rect x="20" y="85" width="90" height="50" rx="0" fill="#dbe7f7" stroke="#2457a6" stroke-width="1.8"/>
+    <text x="65.0" y="115.0" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">Sender</text>
+    <rect x="230" y="85" width="90" height="50" rx="0" fill="#e3f1dc" stroke="#2e7d32" stroke-width="1.8"/>
+    <text x="275.0" y="115.0" font-size="13" text-anchor="middle" fill="#2e7d32" font-weight="bold">Receiver</text>
+    <line x1="110" y1="110" x2="228" y2="110" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="170" y="100" font-size="12" text-anchor="middle" fill="#2457a6" font-weight="bold">1 0 1 1 0 0 0 1</text>
+    <text x="170" y="165" font-size="12" text-anchor="middle" fill="#777">8 bits = 8 bit times</text>
+    <text x="570" y="18" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Parallel: 8 wires, 8 bits at once</text>
+    <rect x="420" y="30" width="90" height="190" rx="0" fill="#dbe7f7" stroke="#2457a6" stroke-width="1.8"/>
+    <text x="465.0" y="130.0" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">Sender</text>
+    <rect x="630" y="30" width="90" height="190" rx="0" fill="#e3f1dc" stroke="#2e7d32" stroke-width="1.8"/>
+    <text x="675.0" y="130.0" font-size="13" text-anchor="middle" fill="#2e7d32" font-weight="bold">Receiver</text>
+    <line x1="510" y1="45" x2="628" y2="45" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="570" y="41" font-size="11" text-anchor="middle" fill="#2457a6" font-weight="bold">1</text>
+    <text x="515" y="41" font-size="10" text-anchor="start" fill="#777">D7</text>
+    <line x1="510" y1="67" x2="628" y2="67" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="570" y="63" font-size="11" text-anchor="middle" fill="#2457a6" font-weight="bold">0</text>
+    <text x="515" y="63" font-size="10" text-anchor="start" fill="#777">D6</text>
+    <line x1="510" y1="89" x2="628" y2="89" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="570" y="85" font-size="11" text-anchor="middle" fill="#2457a6" font-weight="bold">1</text>
+    <text x="515" y="85" font-size="10" text-anchor="start" fill="#777">D5</text>
+    <line x1="510" y1="111" x2="628" y2="111" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="570" y="107" font-size="11" text-anchor="middle" fill="#2457a6" font-weight="bold">1</text>
+    <text x="515" y="107" font-size="10" text-anchor="start" fill="#777">D4</text>
+    <line x1="510" y1="133" x2="628" y2="133" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="570" y="129" font-size="11" text-anchor="middle" fill="#2457a6" font-weight="bold">0</text>
+    <text x="515" y="129" font-size="10" text-anchor="start" fill="#777">D3</text>
+    <line x1="510" y1="155" x2="628" y2="155" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="570" y="151" font-size="11" text-anchor="middle" fill="#2457a6" font-weight="bold">0</text>
+    <text x="515" y="151" font-size="10" text-anchor="start" fill="#777">D2</text>
+    <line x1="510" y1="177" x2="628" y2="177" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="570" y="173" font-size="11" text-anchor="middle" fill="#2457a6" font-weight="bold">0</text>
+    <text x="515" y="173" font-size="10" text-anchor="start" fill="#777">D1</text>
+    <line x1="510" y1="199" x2="628" y2="199" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="570" y="195" font-size="11" text-anchor="middle" fill="#2457a6" font-weight="bold">1</text>
+    <text x="515" y="195" font-size="10" text-anchor="start" fill="#777">D0</text>
+  </g>
+</svg>

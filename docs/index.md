@@ -11,7 +11,7 @@ A beginner-friendly summary of the ESIEA module **"Conception de composants prog
 | 2 | [VHDL basics: structure, concurrent statements, processes, simulation](02-vhdl-basics/index.md) | ✅ |
 | 3 | [VHDL types: std_logic, numeric_std, conversions, arrays, memories](03-types/index.md) | ✅ |
 | 4 | [Advanced: generics, generate, FSMs, synchronous design rules, VHDL-2008](04-advanced/index.md) | ✅ |
-| 5 | DE1-SoC board & interfacing (UART…) | ⏳ |
+| 5 | [DE1-SoC board & interfacing: buttons, displays, GPIO, UART in VHDL](05-de1soc/index.md) | ✅ |
 | – | Tools: Quartus Prime & ModelSim | ⏳ |
 | – | [Glossary FR ↔ EN](glossary.md) | 🚧 grows with each chapter |
 

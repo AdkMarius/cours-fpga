@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 266" width="830" height="266" font-family="Helvetica, Arial, sans-serif">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+  <rect width="830" height="266" fill="#ffffff"/>
+  <g transform="translate(80,8)">
+    <text x="20" y="75" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">Start</text>
+    <text x="20" y="195" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">Data(7:0)</text>
+    <rect x="260" y="20" width="170" height="60" rx="0" fill="#ffe1c4" stroke="#b35c00" stroke-width="1.8"/>
+    <text x="345.0" y="55.0" font-size="12" text-anchor="middle" fill="#b35c00" font-weight="bold">bit counter TickCnt</text>
+    <text x="345" y="72" font-size="11" text-anchor="middle" fill="#b35c00">0 … 433, then restarts</text>
+    <rect x="60" y="40" width="150" height="90" rx="0" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.8"/>
+    <text x="135.0" y="90.0" font-size="14" text-anchor="middle" fill="#2457a6" font-weight="bold">FSM</text>
+    <text x="135" y="108" font-size="11" text-anchor="middle" fill="#2457a6">Idle, StartBit,</text>
+    <text x="135" y="122" font-size="11" text-anchor="middle" fill="#2457a6">DataBits, StopBit</text>
+    <line x1="25" y1="70" x2="58" y2="70" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <polyline points="345,80 345,100 212,100" fill="none" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="280" y="115" font-size="11" text-anchor="middle" fill="#b35c00">end of bit</text>
+    <rect x="260" y="160" width="170" height="60" rx="0" fill="#ffe1c4" stroke="#b35c00" stroke-width="1.8"/>
+    <text x="345.0" y="195.0" font-size="12" text-anchor="middle" fill="#b35c00" font-weight="bold">shift register Shreg</text>
+    <text x="345" y="212" font-size="11" text-anchor="middle" fill="#b35c00">load, then shift right</text>
+    <line x1="25" y1="190" x2="258" y2="190" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <polyline points="210,120 240,120 240,170 258,170" fill="none" stroke="#777" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="232" y="150" font-size="11" text-anchor="end" fill="#777">load / shift</text>
+    <polygon points="500,65.0 538,79.0 538,161.0 500,175.0" fill="#c9e6df" stroke="#222" stroke-width="1.6"/>
+    <text x="505" y="96.5" font-size="11" text-anchor="start" fill="#777">'1'</text>
+    <text x="505" y="124.0" font-size="11" text-anchor="start" fill="#777">'0'</text>
+    <text x="505" y="151.5" font-size="11" text-anchor="start" fill="#777">Shreg(0)</text>
+    <text x="519" y="200" font-size="12" text-anchor="middle" fill="#777" font-weight="bold">Tx register</text>
+    <polyline points="430,190 470,190 470,152 500,152" fill="none" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <polyline points="135,40 135,6 519,6 519,70" fill="none" stroke="#777" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="445" y="0" font-size="11" text-anchor="start" fill="#777">which value to send</text>
+    <line x1="538" y1="120" x2="610" y2="120" stroke="#222" stroke-width="2" marker-end="url(#arr)"/>
+    <text x="618" y="125" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">Tx</text>
+    <text x="490" y="245" font-size="12" text-anchor="middle" fill="#777" font-style="italic">Tx comes from a flip-flop: no glitch can ever reach the line.</text>
+  </g>
+</svg>

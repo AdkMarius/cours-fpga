@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 816 278" width="816" height="278" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="816" height="278" fill="#ffffff"/>
+  <g transform="translate(10,14)">
+    <text x="60" y="85" font-size="13" text-anchor="end" fill="#222" font-weight="bold">Tx</text>
+    <rect x="70" y="50" width="58" height="60" rx="0" fill="#f4f4f4" stroke="#ccc" stroke-width="0.8"/>
+    <text x="99.0" y="132" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">idle</text>
+    <text x="99.0" y="44" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">1</text>
+    <rect x="128" y="50" width="58" height="60" rx="0" fill="#fde0dc" stroke="#ccc" stroke-width="0.8"/>
+    <text x="157.0" y="132" font-size="12" text-anchor="middle" fill="#c62828" font-weight="bold">start</text>
+    <text x="157.0" y="44" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">0</text>
+    <rect x="186" y="50" width="58" height="60" rx="0" fill="#e8f0ff" stroke="#ccc" stroke-width="0.8"/>
+    <text x="215.0" y="132" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">D0</text>
+    <text x="215.0" y="44" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">1</text>
+    <rect x="244" y="50" width="58" height="60" rx="0" fill="#e8f0ff" stroke="#ccc" stroke-width="0.8"/>
+    <text x="273.0" y="132" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">D1</text>
+    <text x="273.0" y="44" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">1</text>
+    <rect x="302" y="50" width="58" height="60" rx="0" fill="#e8f0ff" stroke="#ccc" stroke-width="0.8"/>
+    <text x="331.0" y="132" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">D2</text>
+    <text x="331.0" y="44" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">0</text>
+    <rect x="360" y="50" width="58" height="60" rx="0" fill="#e8f0ff" stroke="#ccc" stroke-width="0.8"/>
+    <text x="389.0" y="132" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">D3</text>
+    <text x="389.0" y="44" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">1</text>
+    <rect x="418" y="50" width="58" height="60" rx="0" fill="#e8f0ff" stroke="#ccc" stroke-width="0.8"/>
+    <text x="447.0" y="132" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">D4</text>
+    <text x="447.0" y="44" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">0</text>
+    <rect x="476" y="50" width="58" height="60" rx="0" fill="#e8f0ff" stroke="#ccc" stroke-width="0.8"/>
+    <text x="505.0" y="132" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">D5</text>
+    <text x="505.0" y="44" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">0</text>
+    <rect x="534" y="50" width="58" height="60" rx="0" fill="#e8f0ff" stroke="#ccc" stroke-width="0.8"/>
+    <text x="563.0" y="132" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">D6</text>
+    <text x="563.0" y="44" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">1</text>
+    <rect x="592" y="50" width="58" height="60" rx="0" fill="#e8f0ff" stroke="#ccc" stroke-width="0.8"/>
+    <text x="621.0" y="132" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">D7</text>
+    <text x="621.0" y="44" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">0</text>
+    <rect x="650" y="50" width="58" height="60" rx="0" fill="#dcefdc" stroke="#ccc" stroke-width="0.8"/>
+    <text x="679.0" y="132" font-size="12" text-anchor="middle" fill="#2e7d32" font-weight="bold">stop</text>
+    <text x="679.0" y="44" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">1</text>
+    <rect x="708" y="50" width="58" height="60" rx="0" fill="#f4f4f4" stroke="#ccc" stroke-width="0.8"/>
+    <text x="737.0" y="132" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">idle</text>
+    <text x="737.0" y="44" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">1</text>
+    <polyline points="70,58 128,58 128,102 186,102 186,58 244,58 244,58 302,58 302,102 360,102 360,58 418,58 418,102 476,102 476,102 534,102 534,58 592,58 592,102 650,102 650,58 708,58 708,58 766,58" fill="none" stroke="#2e7d32" stroke-width="2.2"/>
+    <line x1="186" y1="150" x2="650" y2="150" stroke="#2457a6" stroke-width="1.2"/>
+    <line x1="186" y1="145" x2="186" y2="155" stroke="#2457a6" stroke-width="1.2"/>
+    <line x1="650" y1="145" x2="650" y2="155" stroke="#2457a6" stroke-width="1.2"/>
+    <text x="418.0" y="168" font-size="12" text-anchor="middle" fill="#2457a6" font-weight="bold">8 data bits, LSB first: 0x4B = 0100 1011 is sent 1 1 0 1 0 0 1 0</text>
+    <line x1="128" y1="195" x2="708" y2="195" stroke="#222" stroke-width="1.2"/>
+    <line x1="128" y1="190" x2="128" y2="200" stroke="#222" stroke-width="1.2"/>
+    <line x1="708" y1="190" x2="708" y2="200" stroke="#222" stroke-width="1.2"/>
+    <text x="418.0" y="213" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">one frame = 10 bits (8N1)</text>
+    <line x1="128" y1="16" x2="186" y2="16" stroke="#b35c00" stroke-width="1.2"/>
+    <line x1="128" y1="11" x2="128" y2="21" stroke="#b35c00" stroke-width="1.2"/>
+    <line x1="186" y1="11" x2="186" y2="21" stroke="#b35c00" stroke-width="1.2"/>
+    <text x="194" y="21" font-size="12" text-anchor="start" fill="#b35c00" font-weight="bold">1 bit = 1 / baud = 8.68 µs at 115200 baud = 434 cycles of 50 MHz</text>
+  </g>
+</svg>

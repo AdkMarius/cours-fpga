@@ -89,4 +89,10 @@ nav:
       - 4.3 Rules for synchronous designs: 04-advanced/sync-design-rules.md
       - 4.4 VHDL-2008: 04-advanced/vhdl-2008.md
       - Chapter summary: 04-advanced/summary.md
+  - 5. DE1-SoC board & UART:
+      - Overview: 05-de1soc/index.md
+      - 5.1 The DE1-SoC board: 05-de1soc/board.md
+      - 5.2 Serial communication & UART: 05-de1soc/serial.md
+      - 5.3 A UART in VHDL: 05-de1soc/uart-vhdl.md
+      - Chapter summary: 05-de1soc/summary.md
   - Glossary (FR ↔ EN): glossary.md
