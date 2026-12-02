@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" width="640" height="220" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <rect x="0" y="0" width="640" height="220" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  </defs>
+  <!-- Single-ended -->
+  <text x="20" y="25" font-weight="bold">Single-ended (1 wire + ground)</text>
+  <rect x="20" y="45" width="70" height="40" fill="#cfe3ff" stroke="#2457a6"/><text x="30" y="70">Sender</text>
+  <rect x="230" y="45" width="80" height="40" fill="#d9f2d9" stroke="#2e7d32"/><text x="238" y="70">Receiver</text>
+  <line x1="90" y1="58" x2="228" y2="58" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <text x="120" y="52" font-size="12">signal (e.g. 3.3 V)</text>
+  <line x1="90" y1="76" x2="230" y2="76" stroke="#777" stroke-dasharray="4 3"/>
+  <text x="128" y="94" font-size="12" fill="#777">GND (common reference)</text>
+  <text x="20" y="130" font-size="12">Receiver reads: V(signal) − V(GND)</text>
+  <text x="20" y="148" font-size="12">Noise on the wire → directly</text>
+  <text x="20" y="164" font-size="12">changes what is read.</text>
+  <text x="20" y="190" font-size="12" fill="#555">e.g. LVTTL, LVCMOS33/25/18</text>
+
+  <!-- Differential -->
+  <text x="340" y="25" font-weight="bold">Differential (2 wires: P and N)</text>
+  <rect x="340" y="45" width="70" height="40" fill="#cfe3ff" stroke="#2457a6"/><text x="350" y="70">Sender</text>
+  <rect x="540" y="45" width="80" height="40" fill="#d9f2d9" stroke="#2e7d32"/><text x="548" y="70">Receiver</text>
+  <line x1="410" y1="55" x2="538" y2="55" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="410" y1="77" x2="538" y2="77" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <text x="460" y="50" font-size="12">P</text><text x="460" y="94" font-size="12">N</text>
+  <text x="340" y="130" font-size="12">Receiver reads: V(P) − V(N)</text>
+  <text x="340" y="148" font-size="12">Noise hits both wires equally →</text>
+  <text x="340" y="164" font-size="12">it cancels out in the difference.</text>
+  <text x="340" y="190" font-size="12" fill="#555">e.g. LVDS (common-mode rejection)</text>
+</svg>

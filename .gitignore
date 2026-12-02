@@ -1,0 +1,22 @@
+# MkDocs build output
+site/
+
+# ModelSim
+work/
+transcript
+*.wlf
+*.vstf
+modelsim.ini
+
+# Quartus
+db/
+incremental_db/
+output_files/
+simulation/
+*.qws
+*.bak
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200" width="440" height="200" font-family="Helvetica, Arial, sans-serif" font-size="15">
+  <rect x="0" y="0" width="440" height="200" fill="#ffffff"/>
+  <g fill="none" stroke="#222" stroke-width="2">
+    <!-- inputs -->
+    <line x1="30" y1="45" x2="75" y2="45"/>
+    <line x1="30" y1="75" x2="150" y2="75"/>
+    <line x1="30" y1="125" x2="150" y2="125"/>
+    <line x1="30" y1="155" x2="150" y2="155"/>
+    <!-- NOT gate -->
+    <polygon points="75,32 75,58 105,45"/>
+    <circle cx="110" cy="45" r="5"/>
+    <line x1="115" y1="45" x2="150" y2="45"/>
+    <!-- AND gate 1 -->
+    <path d="M150,30 L180,30 A30,30 0 0 1 180,90 L150,90 Z"/>
+    <!-- AND gate 2 -->
+    <path d="M150,110 L180,110 A30,30 0 0 1 180,170 L150,170 Z"/>
+    <!-- wires to OR -->
+    <polyline points="210,60 245,60 245,85 270,85"/>
+    <polyline points="210,140 245,140 245,115 270,115"/>
+    <!-- OR gate -->
+    <path d="M262,70 Q285,100 262,130 Q320,130 345,100 Q320,70 262,70 Z"/>
+    <line x1="345" y1="100" x2="395" y2="100"/>
+  </g>
+  <g fill="#222">
+    <text x="10" y="50">A</text>
+    <text x="10" y="80">B</text>
+    <text x="10" y="130">C</text>
+    <text x="10" y="160">D</text>
+    <text x="402" y="105">Z</text>
+    <text x="70" y="24" font-size="12" fill="#555">NOT</text>
+    <text x="165" y="24" font-size="12" fill="#555">AND</text>
+    <text x="165" y="190" font-size="12" fill="#555">AND</text>
+    <text x="290" y="64" font-size="12" fill="#555">OR</text>
+  </g>
+</svg>

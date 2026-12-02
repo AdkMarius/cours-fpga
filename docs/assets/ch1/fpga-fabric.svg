@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 380" width="620" height="380" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <rect x="0" y="0" width="620" height="380" fill="#ffffff"/>
+  <!-- chip -->
+  <rect x="20" y="20" width="360" height="340" fill="#eeeeee" stroke="#444" stroke-width="2"/>
+  <!-- I/O ring -->
+  <g fill="#b0703a">
+    <rect x="35" y="27" width="14" height="10"/><rect x="65" y="27" width="14" height="10"/><rect x="95" y="27" width="14" height="10"/><rect x="125" y="27" width="14" height="10"/><rect x="155" y="27" width="14" height="10"/><rect x="185" y="27" width="14" height="10"/><rect x="215" y="27" width="14" height="10"/><rect x="245" y="27" width="14" height="10"/><rect x="275" y="27" width="14" height="10"/><rect x="305" y="27" width="14" height="10"/><rect x="335" y="27" width="14" height="10"/>
+    <rect x="35" y="343" width="14" height="10"/><rect x="65" y="343" width="14" height="10"/><rect x="95" y="343" width="14" height="10"/><rect x="125" y="343" width="14" height="10"/><rect x="155" y="343" width="14" height="10"/><rect x="185" y="343" width="14" height="10"/><rect x="215" y="343" width="14" height="10"/><rect x="245" y="343" width="14" height="10"/><rect x="275" y="343" width="14" height="10"/><rect x="305" y="343" width="14" height="10"/><rect x="335" y="343" width="14" height="10"/>
+    <rect x="27" y="55" width="10" height="14"/><rect x="27" y="95" width="10" height="14"/><rect x="27" y="135" width="10" height="14"/><rect x="27" y="175" width="10" height="14"/><rect x="27" y="215" width="10" height="14"/><rect x="27" y="255" width="10" height="14"/><rect x="27" y="295" width="10" height="14"/>
+    <rect x="363" y="55" width="10" height="14"/><rect x="363" y="95" width="10" height="14"/><rect x="363" y="135" width="10" height="14"/><rect x="363" y="175" width="10" height="14"/><rect x="363" y="215" width="10" height="14"/><rect x="363" y="255" width="10" height="14"/><rect x="363" y="295" width="10" height="14"/>
+  </g>
+  <!-- routing grid -->
+  <g stroke="#9aa" stroke-width="1">
+    <line x1="45" y1="70" x2="355" y2="70"/><line x1="45" y1="120" x2="355" y2="120"/><line x1="45" y1="170" x2="355" y2="170"/><line x1="45" y1="220" x2="355" y2="220"/><line x1="45" y1="270" x2="355" y2="270"/><line x1="45" y1="320" x2="355" y2="320"/>
+    <line x1="60" y1="50" x2="60" y2="335"/><line x1="110" y1="50" x2="110" y2="335"/><line x1="190" y1="50" x2="190" y2="335"/><line x1="240" y1="50" x2="240" y2="335"/><line x1="320" y1="50" x2="320" y2="335"/>
+  </g>
+  <!-- logic blocks -->
+  <g fill="#4a7fd4">
+    <rect x="68" y="78" width="34" height="34"/><rect x="68" y="128" width="34" height="34"/><rect x="68" y="178" width="34" height="34"/><rect x="68" y="228" width="34" height="34"/><rect x="68" y="278" width="34" height="34"/>
+    <rect x="198" y="78" width="34" height="34"/><rect x="198" y="128" width="34" height="34"/><rect x="198" y="178" width="34" height="34"/><rect x="198" y="228" width="34" height="34"/><rect x="198" y="278" width="34" height="34"/>
+    <rect x="278" y="78" width="34" height="34"/><rect x="278" y="128" width="34" height="34"/><rect x="278" y="178" width="34" height="34"/><rect x="278" y="228" width="34" height="34"/><rect x="278" y="278" width="34" height="34"/>
+  </g>
+  <!-- RAM and DSP columns -->
+  <rect x="122" y="78" width="22" height="234" fill="#f2b632"/>
+  <rect x="155" y="78" width="22" height="234" fill="#7a3fb0"/>
+  <rect x="250" y="78" width="16" height="234" fill="#f2b632"/>
+  <!-- switch boxes -->
+  <g fill="#c62828">
+    <circle cx="110" cy="120" r="4"/><circle cx="190" cy="170" r="4"/><circle cx="240" cy="220" r="4"/><circle cx="320" cy="270" r="4"/><circle cx="60" cy="170" r="4"/><circle cx="240" cy="120" r="4"/>
+  </g>
+
+  <!-- legend -->
+  <g font-size="13" fill="#222">
+    <rect x="400" y="50" width="18" height="18" fill="#4a7fd4"/><text x="426" y="64">Logic blocks (LUT + FF)</text>
+    <rect x="400" y="90" width="18" height="18" fill="#f2b632"/><text x="426" y="104">Block RAM (RAM/ROM)</text>
+    <rect x="400" y="130" width="18" height="18" fill="#7a3fb0"/><text x="426" y="144">DSP blocks (multipliers)</text>
+    <rect x="400" y="170" width="18" height="18" fill="#b0703a"/><text x="426" y="184">I/O blocks (pins)</text>
+    <line x1="400" y1="219" x2="418" y2="219" stroke="#9aa" stroke-width="2"/><text x="426" y="224">Routing wires</text>
+    <circle cx="409" cy="259" r="5" fill="#c62828"/><text x="426" y="264">Switch boxes</text>
+    <text x="400" y="300" font-size="12" fill="#555">Configuration bits (SRAM) decide:</text>
+    <text x="400" y="318" font-size="12" fill="#555">what each LUT computes and which</text>
+    <text x="400" y="336" font-size="12" fill="#555">switches connect which wires.</text>
+  </g>
+</svg>
