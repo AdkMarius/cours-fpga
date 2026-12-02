@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 206" width="560" height="206" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="560" height="206" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <polygon points="38,23 52,23 60,30 52,37 38,37" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="33" y="35" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">SELB</text>
+    <polygon points="38,48 52,48 60,55 52,62 38,62" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="33" y="60" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">SELA</text>
+    <text x="120" y="89" font-size="12" text-anchor="start" fill="#777">'0'</text>
+    <polygon points="38,118 52,118 60,125 52,132 38,132" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="33" y="130" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">A</text>
+    <polygon points="38,158 52,158 60,165 52,172 38,172" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="33" y="170" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">B</text>
+    <polygon points="150,65.0 188,79.0 188,131.0 150,145.0" fill="#c9e6df" stroke="#222" stroke-width="1.6"/>
+    <text x="155" y="95.66666666666667" font-size="11" text-anchor="start" fill="#777">0</text>
+    <text x="155" y="122.33333333333334" font-size="11" text-anchor="start" fill="#777">1</text>
+    <text x="169.0" y="57.0" font-size="12" text-anchor="middle" fill="#777">F~0</text>
+    <polyline points="145,85 150,91.66666666666667" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="60,125 150,118.33333333333334" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="60,55 169,55 169.0,72.0" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="270,85.0 308,99.0 308,151.0 270,165.0" fill="#c9e6df" stroke="#222" stroke-width="1.6"/>
+    <text x="275" y="115.66666666666667" font-size="11" text-anchor="start" fill="#777">0</text>
+    <text x="275" y="142.33333333333334" font-size="11" text-anchor="start" fill="#777">1</text>
+    <text x="289.0" y="77.0" font-size="12" text-anchor="middle" fill="#777">F~1</text>
+    <polyline points="188,105 230,105 230,105 270,111.66666666666667" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="60,165 230,165 230,138.3 270,138.33333333333334" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="60,30 289,30 289.0,92.0" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="360,118 374,118 382,125 374,132 360,132" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="387" y="130" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">F</text>
+    <polyline points="308,125 360,125" fill="none" stroke="#222" stroke-width="1.6"/>
+  </g>
+</svg>

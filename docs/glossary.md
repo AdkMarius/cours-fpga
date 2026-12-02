@@ -4,23 +4,54 @@ Terms in the order of the French alphabet. The chapter where each term first app
 
 | Français | English | Meaning |
 |---|---|---|
+| affectation (simple) | (simple) assignment | `Y <= expression;` (ch. 2) |
+| affectation conditionnelle | conditional assignment | `Y <= a when cond else b;` gives a chain of muxes (ch. 2) |
+| affectation par défaut | default assignment | Value given at the top of a process to avoid latches (ch. 2) |
+| affectation sélective | selected assignment | `with S select Y <= …;` gives one mux (ch. 2) |
+| association par nom / par position | named / positional association | `port map (A=>X)` vs `port map (X, …)` (ch. 2) |
+| attente infinie | infinite wait | `wait;` stops a process forever (ch. 2) |
 | bascule | flip-flop (FF) | 1-bit memory element updated on a clock edge (ch. 1) |
 | banc de test | testbench | VHDL code that applies stimuli to a design to check it (ch. 1) |
+| bibliothèque | library | Collection of packages, e.g. `ieee` (ch. 2) |
 | bitstream | bitstream | Binary file holding the FPGA configuration (ch. 1) |
 | bloc d'E/S | I/O block | Block that connects the FPGA to its pins (ch. 1) |
 | bloc logique | logic block | Configurable computing block (LUT + FF + mux); ALM on Cyclone V (ch. 1) |
 | bloc mémoire | memory block / block RAM | Dedicated on-chip RAM/ROM (ch. 1) |
 | boîte de commutation | switch box | Programmable switch connecting routing wires (ch. 1) |
+| boucle | loop | `for` / `while`; unrolled into hardware (ch. 2) |
 | cahier des charges | specification | Description of what the system must do (ch. 1) |
 | circuit configurable | programmable logic device (PLD) | Chip whose logic/wiring the user configures (ch. 1) |
 | circuit intégré | integrated circuit (IC) | Chip (ch. 1) |
 | circuit précaractérisé | standard-cell circuit | ASIC built from a library of pre-designed cells (ch. 1) |
 | circuit prédiffusé | gate array | ASIC with pre-placed transistors; only the wiring is custom (ch. 1) |
 | circuit sur mesure | full-custom circuit | ASIC designed down to each transistor (ch. 1) |
+| comportemental | behavioural | Architecture style based on processes (ch. 2) |
+| composant | component | An entity used inside another one (ch. 2) |
+| delta délai | delta delay | Zero-time step between a signal assignment and its update (ch. 2) |
+| entité | entity | External interface (ports) of a VHDL design (ch. 2) |
+| flot de données | dataflow | Architecture style based on concurrent assignments (ch. 2) |
+| front montant / descendant | rising / falling edge | `rising_edge(clk)` / `falling_edge(clk)` (ch. 2) |
+| horloge | clock | Periodic signal that paces the flip-flops (ch. 2) |
+| instanciation | instantiation | Placing a copy of an entity in another design (ch. 2) |
+| instructions concurrentes | concurrent statements | Statements that all run in parallel (ch. 2) |
+| instructions séquentielles | sequential statements | Statements read in order, inside a process (ch. 2) |
+| liste de sensibilité | sensitivity list | Signals that wake up a process (ch. 2) |
 | logique combinatoire | combinational logic | Output depends only on the current inputs (ch. 1) |
 | logique de retenue | carry logic | Dedicated hardware for fast addition (ch. 1) |
 | logique séquentielle | sequential logic | Output depends on inputs **and** stored state (ch. 1) |
+| multiplexeur | multiplexer (mux) | Selects one of several inputs (ch. 2) |
+| parité (impaire) | (odd) parity | Extra bit that makes the number of 1s odd (ch. 2) |
+| peu importe | don't care | `'-'` in VHDL, X in truth tables (ch. 2) |
 | placement et routage | place & route | Putting the netlist on physical blocks and wiring them (ch. 1) |
+| poids fort / poids faible | MSB / LSB | Most / least significant bit (ch. 2) |
+| processus | process | Block of sequential statements (ch. 2) |
 | programmation de la carte | board programming | Loading the bitstream into the FPGA (ch. 1) |
+| registre à décalage | shift register | Chain of flip-flops that moves bits one stage per clock (ch. 2) |
+| reset asynchrone / synchrone | asynchronous / synchronous reset | Acts immediately / only on a clock edge (ch. 2) |
+| signal | signal | Internal wire of an architecture, assigned with `<=` (ch. 2) |
+| structurel | structural | Architecture style based on component instantiation (ch. 2) |
 | synthèse | synthesis | Translating HDL into the target's hardware resources (ch. 1) |
 | table de vérité | truth table | Output for every input combination (ch. 1) |
+| tableau de Karnaugh | Karnaugh map | Grid used to simplify Boolean expressions (ch. 2) |
+| variable | variable | Process-local object, assigned with `:=`, updated immediately (ch. 2) |
+| verrou | latch | Level-sensitive memory, usually unwanted in FPGA designs (ch. 2) |

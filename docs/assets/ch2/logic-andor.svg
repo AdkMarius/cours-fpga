@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 346" width="690" height="346" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="690" height="346" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <rect x="20" y="15" width="240" height="120" rx="0" fill="#fafafa" stroke="#777" stroke-width="1" stroke-dasharray="5 4"/>
+    <text x="28" y="32" font-size="12" text-anchor="start" fill="#777" font-weight="bold">ANDOR</text>
+    <polygon points="48,48 62,48 70,55 62,62 48,62" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="43" y="60" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">A</text>
+    <polygon points="48,73 62,73 70,80 62,87 48,87" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="43" y="85" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">B</text>
+    <polygon points="48,108 62,108 70,115 62,122 48,122" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="43" y="120" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">C</text>
+    <path d="M100,45.0 L128.0,45.0 A22.0,22.0 0 0 1 128.0,89.0 L100,89.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <polyline points="70,55 85,55 85,52.3 100,59.666666666666664" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="70,80 85,80 85,81.7 100,74.33333333333333" fill="none" stroke="#222" stroke-width="1.6"/>
+    <path d="M160,68.0 Q178,90 160,112.0 Q202.0,112.0 222,90 Q202.0,68.0 160,68.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <polyline points="150.0,67 150,67 150,75.3 166,82.66666666666667" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="70,115 150,115 150,104.7 166,97.33333333333333" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="230,83 244,83 252,90 244,97 230,97" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="257" y="95" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">F</text>
+    <polyline points="222,90 230,90" fill="none" stroke="#222" stroke-width="1.6"/>
+    <text x="140" y="150" font-size="12" text-anchor="middle" fill="#777" font-style="italic">F = (A and B) or C</text>
+    <rect x="60" y="170" width="450" height="150" rx="0" fill="#fafafa" stroke="#777" stroke-width="1" stroke-dasharray="5 4"/>
+    <text x="68" y="187" font-size="12" text-anchor="start" fill="#777" font-weight="bold">LOGIC</text>
+    <polygon points="88,193 102,193 110,200 102,207 88,207" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="83" y="205" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">J</text>
+    <polygon points="88,218 102,218 110,225 102,232 88,232" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="83" y="230" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">K</text>
+    <polygon points="88,243 102,243 110,250 102,257 88,257" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="83" y="255" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">L</text>
+    <polygon points="88,268 102,268 110,275 102,282 88,282" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="83" y="280" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">M</text>
+    <polygon points="88,293 102,293 110,300 102,307 88,307" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="83" y="305" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">N</text>
+    <rect x="150" y="192" width="90" height="66" rx="0" fill="#eef3ea" stroke="#2e7d32" stroke-width="1.8"/>
+    <text x="195.0" y="230.0" font-size="12" text-anchor="middle" fill="#2e7d32" font-weight="bold">ANDOR1</text>
+    <text x="155" y="212.5" font-size="11" text-anchor="start" fill="#2e7d32">A</text>
+    <text x="155" y="229.0" font-size="11" text-anchor="start" fill="#2e7d32">B</text>
+    <text x="155" y="245.5" font-size="11" text-anchor="start" fill="#2e7d32">C</text>
+    <text x="235" y="229.0" font-size="11" text-anchor="end" fill="#2e7d32">F</text>
+    <rect x="330" y="232" width="90" height="76" rx="0" fill="#eef3ea" stroke="#2e7d32" stroke-width="1.8"/>
+    <text x="375.0" y="275.0" font-size="12" text-anchor="middle" fill="#2e7d32" font-weight="bold">ANDOR2</text>
+    <text x="335" y="255.0" font-size="11" text-anchor="start" fill="#2e7d32">A</text>
+    <text x="335" y="274.0" font-size="11" text-anchor="start" fill="#2e7d32">B</text>
+    <text x="335" y="293.0" font-size="11" text-anchor="start" fill="#2e7d32">C</text>
+    <text x="415" y="274.0" font-size="11" text-anchor="end" fill="#2e7d32">F</text>
+    <polyline points="110,200 130,200 130,208.5 150,208.5" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="110,225 135,225 150,225.0" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="110,250 140,250 140,241.5 150,241.5" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="240,225.0 290,225.0 290,251.0 330,251.0" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="290" cy="225.0" r="3.2" fill="#222"/>
+    <text x="262" y="219.0" font-size="12" text-anchor="start" fill="#777" font-weight="bold">S</text>
+    <polyline points="290,225.0 290,200 470,200" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="470,193 484,193 492,200 484,207 470,207" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="497" y="205" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">P</text>
+    <polyline points="110,275 300,275 300,270.0 330,270.0" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="110,300 310,300 310,289.0 330,289.0" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="420,270.0 470,270.0" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="470,263.0 484,263.0 492,270.0 484,277.0 470,277.0" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="497" y="275.0" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">Q</text>
+  </g>
+</svg>

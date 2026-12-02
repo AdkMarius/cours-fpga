@@ -57,4 +57,14 @@ extra_javascript:
 nav:
   - Home: index.md
   - 1. FPGA & VHDL introduction: 01-fpga-intro.md
+  - 2. VHDL basics:
+      - Overview: 02-vhdl-basics/index.md
+      - 2.1 Structure of a VHDL file: 02-vhdl-basics/structure.md
+      - 2.2 Signals, constants, operators: 02-vhdl-basics/signals-operators.md
+      - 2.3 Concurrent statements: 02-vhdl-basics/concurrent.md
+      - 2.4 Components: 02-vhdl-basics/components.md
+      - 2.5 Processes: 02-vhdl-basics/processes.md
+      - 2.6 Delta delay & variables: 02-vhdl-basics/delta-variables.md
+      - 2.7 Simulation & testbenches: 02-vhdl-basics/simulation.md
+      - Chapter summary: 02-vhdl-basics/summary.md
   - Glossary (FR ↔ EN): glossary.md

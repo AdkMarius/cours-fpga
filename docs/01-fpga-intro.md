@@ -193,7 +193,7 @@ The key idea is the **LUT** (*LookUp Table*). A LUT is a tiny memory that stores
 
 So **any** combinational function of N inputs fits in one N-input LUT. You just fill in the table.
 
-**Example from the course.** Take this combinational circuit (*logique combinatoire*):
+**Example.** Take this combinational circuit (*logique combinatoire*):
 
 ![Combinational example](assets/ch1/combinational-example.svg)
 

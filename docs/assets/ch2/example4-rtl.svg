@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 216" width="600" height="216" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="600" height="216" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <polygon points="28,33 42,33 50,40 42,47 28,47" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="23" y="45" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">B</text>
+    <polygon points="28,123 42,123 50,130 42,137 28,137" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="23" y="135" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">A</text>
+    <text x="118" y="89" font-size="12" text-anchor="start" fill="#777">'0'</text>
+    <polygon points="140,60.0 178,74.0 178,126.0 140,140.0" fill="#c9e6df" stroke="#222" stroke-width="1.6"/>
+    <text x="145" y="90.66666666666667" font-size="11" text-anchor="start" fill="#777">0</text>
+    <text x="145" y="117.33333333333334" font-size="11" text-anchor="start" fill="#777">1</text>
+    <text x="159.0" y="52.0" font-size="12" text-anchor="middle" fill="#777">Y~0</text>
+    <polyline points="136,85 140,86.66666666666667" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="135.5" cy="113.3" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <polyline points="50,130 100,130 100,113.3 131,113.3" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="50,40 159,40 159.0,67.0" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="280,80.0 318,94.0 318,146.0 280,160.0" fill="#c9e6df" stroke="#222" stroke-width="1.6"/>
+    <text x="285" y="110.66666666666667" font-size="11" text-anchor="start" fill="#777">0</text>
+    <text x="285" y="137.33333333333334" font-size="11" text-anchor="start" fill="#777">1</text>
+    <circle cx="299.0" cy="82.5" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <text x="299.0" y="72.0" font-size="12" text-anchor="middle" fill="#777">Y~1</text>
+    <polyline points="178,100 240,100 240,105 280,106.66666666666667" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="100" cy="130" r="3.2" fill="#222"/>
+    <polyline points="100,130 100,165 250,165 250,133.3 280,133.33333333333334" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="159" cy="40" r="3.2" fill="#222"/>
+    <polyline points="159,40 299,40 299.0,78.0" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="380,113 394,113 402,120 394,127 380,127" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="407" y="125" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">Y</text>
+    <polyline points="318,120 380,120" fill="none" stroke="#222" stroke-width="1.6"/>
+    <text x="235" y="192" font-size="11" text-anchor="middle" fill="#777" font-style="italic">B=0 → 2nd mux takes input 1 = A      B=1 → input 0 = 1st mux = not A</text>
+  </g>
+</svg>

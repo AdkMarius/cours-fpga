@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 206" width="830" height="206" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="830" height="206" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <polygon points="28,53 42,53 50,60 42,67 28,67" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="23" y="65" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">serial_in</text>
+    <polygon points="28,133 42,133 50,140 42,147 28,147" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="23" y="145" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">clk</text>
+    <polygon points="28,168 42,168 50,175 42,182 28,182" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="23" y="180" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">rst</text>
+    <rect x="90" y="40" width="80" height="80" rx="0" fill="#ffe1c4" stroke="#b35c00" stroke-width="1.8"/>
+    <text x="98" y="64" font-size="13" text-anchor="start" fill="#b35c00" font-weight="bold">D</text>
+    <text x="162" y="64" font-size="13" text-anchor="end" fill="#b35c00" font-weight="bold">Q</text>
+    <polyline points="90,89 100,96 90,103" fill="none" stroke="#b35c00" stroke-width="1.6"/>
+    <text x="104" y="100" font-size="11" text-anchor="start" fill="#b35c00">CLK</text>
+    <text x="130.0" y="114" font-size="10" text-anchor="middle" fill="#b35c00">CLRN</text>
+    <text x="130.0" y="32" font-size="12" text-anchor="middle" fill="#777" font-weight="bold">Q1</text>
+    <polyline points="50,60 90,60" fill="none" stroke="#222" stroke-width="1.6"/>
+    <rect x="230" y="40" width="80" height="80" rx="0" fill="#ffe1c4" stroke="#b35c00" stroke-width="1.8"/>
+    <text x="238" y="64" font-size="13" text-anchor="start" fill="#b35c00" font-weight="bold">D</text>
+    <text x="302" y="64" font-size="13" text-anchor="end" fill="#b35c00" font-weight="bold">Q</text>
+    <polyline points="230,89 240,96 230,103" fill="none" stroke="#b35c00" stroke-width="1.6"/>
+    <text x="244" y="100" font-size="11" text-anchor="start" fill="#b35c00">CLK</text>
+    <text x="270.0" y="114" font-size="10" text-anchor="middle" fill="#b35c00">CLRN</text>
+    <text x="270.0" y="32" font-size="12" text-anchor="middle" fill="#777" font-weight="bold">Q2</text>
+    <polyline points="170,60 230,60" fill="none" stroke="#222" stroke-width="1.6"/>
+    <rect x="370" y="40" width="80" height="80" rx="0" fill="#ffe1c4" stroke="#b35c00" stroke-width="1.8"/>
+    <text x="378" y="64" font-size="13" text-anchor="start" fill="#b35c00" font-weight="bold">D</text>
+    <text x="442" y="64" font-size="13" text-anchor="end" fill="#b35c00" font-weight="bold">Q</text>
+    <polyline points="370,89 380,96 370,103" fill="none" stroke="#b35c00" stroke-width="1.6"/>
+    <text x="384" y="100" font-size="11" text-anchor="start" fill="#b35c00">CLK</text>
+    <text x="410.0" y="114" font-size="10" text-anchor="middle" fill="#b35c00">CLRN</text>
+    <text x="410.0" y="32" font-size="12" text-anchor="middle" fill="#777" font-weight="bold">Q3</text>
+    <polyline points="310,60 370,60" fill="none" stroke="#222" stroke-width="1.6"/>
+    <rect x="510" y="40" width="80" height="80" rx="0" fill="#ffe1c4" stroke="#b35c00" stroke-width="1.8"/>
+    <text x="518" y="64" font-size="13" text-anchor="start" fill="#b35c00" font-weight="bold">D</text>
+    <text x="582" y="64" font-size="13" text-anchor="end" fill="#b35c00" font-weight="bold">Q</text>
+    <polyline points="510,89 520,96 510,103" fill="none" stroke="#b35c00" stroke-width="1.6"/>
+    <text x="524" y="100" font-size="11" text-anchor="start" fill="#b35c00">CLK</text>
+    <text x="550.0" y="114" font-size="10" text-anchor="middle" fill="#b35c00">CLRN</text>
+    <text x="550.0" y="32" font-size="12" text-anchor="middle" fill="#777" font-weight="bold">serial_out</text>
+    <polyline points="450,60 510,60" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="640,53 654,53 662,60 654,67 640,67" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="667" y="65" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">serial_out</text>
+    <polyline points="590,60 640,60" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="75,140 75,96 90,96" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="75" cy="140" r="3.2" fill="#222"/>
+    <polyline points="130.0,175 130.0,120" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="130.0" cy="175" r="3.2" fill="#222"/>
+    <polyline points="215,140 215,96 230,96" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="215" cy="140" r="3.2" fill="#222"/>
+    <polyline points="270.0,175 270.0,120" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="270.0" cy="175" r="3.2" fill="#222"/>
+    <polyline points="355,140 355,96 370,96" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="355" cy="140" r="3.2" fill="#222"/>
+    <polyline points="410.0,175 410.0,120" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="410.0" cy="175" r="3.2" fill="#222"/>
+    <polyline points="495,140 495,96 510,96" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="495" cy="140" r="3.2" fill="#222"/>
+    <polyline points="550.0,175 550.0,120" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="550.0" cy="175" r="3.2" fill="#222"/>
+    <line x1="50" y1="140" x2="495" y2="140" stroke="#222" stroke-width="1.6"/>
+    <line x1="50" y1="175" x2="550" y2="175" stroke="#222" stroke-width="1.6"/>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 206" width="790" height="206" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="790" height="206" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <text x="150" y="20" font-size="13" text-anchor="middle" fill="#2e7d32" font-weight="bold">V is a VARIABLE</text>
+    <polygon points="18,43 32,43 40,50 32,57 18,57" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="13" y="55" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">A</text>
+    <polygon points="18,73 32,73 40,80 32,87 18,87" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="13" y="85" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">B</text>
+    <polygon points="18,113 32,113 40,120 32,127 18,127" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="13" y="125" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">C</text>
+    <path d="M70,43.0 L98.0,43.0 A22.0,22.0 0 0 1 98.0,87.0 L70,87.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <polyline points="40,50 60,50 60,50.3 70,57.666666666666664" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="40,80 60,80 60,79.7 70,72.33333333333333" fill="none" stroke="#222" stroke-width="1.6"/>
+    <path d="M145,70.0 Q163,92 145,114.0 Q187.0,114.0 207,92 Q187.0,70.0 145,70.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <polyline points="120.0,65 135,65 135,77.3 151,84.66666666666667" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="40,120 135,120 135,106.7 151,99.33333333333333" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="220,76 220,108 252,92" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <circle cx="256.5" cy="92" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <polyline points="207,92 220,92" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="270,85 284,85 292,92 284,99 270,99" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="297" y="97" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">F</text>
+    <polyline points="261,92 270,92" fill="none" stroke="#222" stroke-width="1.6"/>
+    <text x="150" y="160" font-size="12" text-anchor="middle" fill="#777" font-style="italic">F = not((A and B) or C)</text>
+    <text x="500" y="20" font-size="13" text-anchor="middle" fill="#c62828" font-weight="bold">V is a SIGNAL</text>
+    <polygon points="368,43 382,43 390,50 382,57 368,57" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="363" y="55" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">A</text>
+    <polygon points="368,68 382,68 390,75 382,82 368,82" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="363" y="80" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">B</text>
+    <text x="398" y="70" font-size="11" text-anchor="start" fill="#c62828">(unused!)</text>
+    <polygon points="368,113 382,113 390,120 382,127 368,127" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="363" y="125" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">C</text>
+    <path d="M440,83.0 Q458,105 440,127.0 Q482.0,127.0 502,105 Q482.0,83.0 440,83.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <polyline points="390,120 420,120 420,119.7 446,112.33333333333333" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="502,105 530,105" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="515" cy="105" r="3.2" fill="#222"/>
+    <polyline points="515,105 515,140 425,140 425,130 425,90.3 446,97.66666666666667" fill="none" stroke="#222" stroke-width="1.6"/>
+    <text x="520" y="98" font-size="12" text-anchor="start" fill="#777" font-weight="bold">V</text>
+    <polygon points="530,89 530,121 562,105" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <circle cx="566.5" cy="105" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <polygon points="590,98 604,98 612,105 604,112 590,112" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="617" y="110" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">F</text>
+    <polyline points="571,105 590,105" fill="none" stroke="#222" stroke-width="1.6"/>
+    <text x="500" y="165" font-size="11" text-anchor="middle" fill="#777" font-style="italic">only the LAST assignment V &lt;= V or C counts:</text>
+    <text x="500" y="180" font-size="11" text-anchor="middle" fill="#777" font-style="italic">V is fed back into itself (combinational loop)</text>
+  </g>
+</svg>

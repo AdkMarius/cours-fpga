@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 206" width="600" height="206" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="600" height="206" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <rect x="70" y="20" width="150" height="120" rx="0" fill="#f7f9fc" stroke="#777" stroke-width="1" stroke-dasharray="5 4"/>
+    <rect x="240" y="20" width="120" height="120" rx="0" fill="#fff7ef" stroke="#777" stroke-width="1" stroke-dasharray="5 4"/>
+    <text x="145" y="158" font-size="12" text-anchor="middle" fill="#777">Combinational logic</text>
+    <text x="300" y="158" font-size="12" text-anchor="middle" fill="#777">Register (flip-flop)</text>
+    <polygon points="115,44 115,76 147,60" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <circle cx="151.5" cy="60" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <rect x="258" y="40" width="80" height="86" rx="0" fill="#ffe1c4" stroke="#b35c00" stroke-width="1.8"/>
+    <text x="266" y="64" font-size="13" text-anchor="start" fill="#b35c00" font-weight="bold">D</text>
+    <text x="330" y="64" font-size="13" text-anchor="end" fill="#b35c00" font-weight="bold">Q</text>
+    <polyline points="258,89 268,96 258,103" fill="none" stroke="#b35c00" stroke-width="1.6"/>
+    <text x="272" y="100" font-size="11" text-anchor="start" fill="#b35c00">CLK</text>
+    <polyline points="156,60 258,60" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="338,60 395,60" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="380" cy="60" r="3.2" fill="#222"/>
+    <polyline points="380,60 380,32 95,32 95,60 115,60" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="395,53 409,53 417,60 409,67 395,67" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="422" y="65" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">Q</text>
+    <polygon points="38,89 52,89 60,96 52,103 38,103" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="33" y="101" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">clk</text>
+    <polyline points="60,96 258,96" fill="none" stroke="#222" stroke-width="1.6"/>
+    <text x="235" y="182" font-size="11" text-anchor="middle" fill="#777" font-style="italic">Each clock edge: Q ← not Q  (data transferred register → logic → register)</text>
+  </g>
+</svg>

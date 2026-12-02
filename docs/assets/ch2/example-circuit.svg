@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 206" width="570" height="206" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="570" height="206" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <polygon points="28,33 42,33 50,40 42,47 28,47" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="23" y="45" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">A</text>
+    <polygon points="28,78 42,78 50,85 42,92 28,92" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="23" y="90" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">B</text>
+    <polygon points="28,143 42,143 50,150 42,157 28,157" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="23" y="155" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">C</text>
+    <path d="M150,28.0 L178.0,28.0 A22.0,22.0 0 0 1 178.0,72.0 L150,72.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <circle cx="204.5" cy="50" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <text x="158" y="22.0" font-size="12" text-anchor="start" fill="#777">Y1 = not(A and B)</text>
+    <path d="M150,118.0 L178.0,118.0 A22.0,22.0 0 0 1 178.0,162.0 L150,162.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <circle cx="145.5" cy="147.33333333333334" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <text x="158" y="112.0" font-size="12" text-anchor="start" fill="#777">Y2 = B and not C</text>
+    <polyline points="50,40 100,40 150,42.666666666666664" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="50,85 110,85 110,64.7 150,57.33333333333333" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="110" cy="85" r="3.2" fill="#222"/>
+    <polyline points="110,85 110,125.3 150,132.66666666666666" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="50,150 100,150 100,154.7 141,147.33333333333334" fill="none" stroke="#222" stroke-width="1.6"/>
+    <path d="M270,73.0 Q288,95 270,117.0 Q312.0,117.0 332,95 Q312.0,73.0 270,73.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <polyline points="209.0,50 250,50 250,80.3 276,87.66666666666667" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="200.0,140 250,140 250,109.7 276,102.33333333333333" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="370,88 384,88 392,95 384,102 370,102" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="397" y="100" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">Y</text>
+    <polyline points="332,95 370,95" fill="none" stroke="#222" stroke-width="1.6"/>
+  </g>
+</svg>

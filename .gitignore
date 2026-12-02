@@ -20,3 +20,4 @@ simulation/
 .DS_Store
 Thumbs.db
 .vscode/
+__pycache__/

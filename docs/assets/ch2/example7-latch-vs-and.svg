@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730 166" width="730" height="166" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="730" height="166" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <text x="140" y="20" font-size="13" text-anchor="middle" fill="#c62828" font-weight="bold">incomplete if → LATCH</text>
+    <polygon points="18,53 32,53 40,60 32,67 18,67" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="13" y="65" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">A</text>
+    <polygon points="18,93 32,93 40,100 32,107 18,107" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="13" y="105" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">B</text>
+    <rect x="80" y="40" width="120" height="80" rx="0" fill="#fdecea" stroke="#c62828" stroke-width="1.8"/>
+    <text x="140.0" y="85.0" font-size="12" text-anchor="middle" fill="#c62828" font-weight="bold">LATCH</text>
+    <text x="85" y="70.66666666666667" font-size="11" text-anchor="start" fill="#c62828">DATAIN</text>
+    <text x="85" y="97.33333333333334" font-size="11" text-anchor="start" fill="#c62828">ENABLE</text>
+    <text x="195" y="84.0" font-size="11" text-anchor="end" fill="#c62828">Q</text>
+    <polyline points="40,60 60,60 60,66.66666666666667 80,66.66666666666667" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="75.5" cy="93.33333333333334" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <polyline points="40,100 60,100 60,93.33333333333334 71,93.33333333333334" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="230,73 244,73 252,80 244,87 230,87" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="257" y="85" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">Y</text>
+    <polyline points="200,80.0 230,80" fill="none" stroke="#222" stroke-width="1.6"/>
+    <text x="140" y="140" font-size="11" text-anchor="middle" fill="#777" font-style="italic">Y keeps its old value when B = 1</text>
+    <text x="450" y="20" font-size="13" text-anchor="middle" fill="#2e7d32" font-weight="bold">complete if → AND gate</text>
+    <polygon points="358,53 372,53 380,60 372,67 358,67" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="353" y="65" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">A</text>
+    <polygon points="358,93 372,93 380,100 372,107 358,107" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="353" y="105" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">B</text>
+    <path d="M420,58.0 L448.0,58.0 A22.0,22.0 0 0 1 448.0,102.0 L420,102.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <circle cx="415.5" cy="87.33333333333333" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <polyline points="380,60 400,60 400,65.3 420,72.66666666666667" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="380,100 400,100 400,94.7 411,87.33333333333333" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="520,73 534,73 542,80 534,87 520,87" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="547" y="85" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">Y</text>
+    <polyline points="470.0,80 520,80" fill="none" stroke="#222" stroke-width="1.6"/>
+    <text x="450" y="140" font-size="11" text-anchor="middle" fill="#777" font-style="italic">Y = A and not B (no memory)</text>
+  </g>
+</svg>

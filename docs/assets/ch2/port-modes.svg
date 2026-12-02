@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 216" width="550" height="216" font-family="Helvetica, Arial, sans-serif">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+  <rect width="550" height="216" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <rect x="140" y="25" width="130" height="150" rx="0" fill="#f4f6fb" stroke="#2457a6" stroke-width="2"/>
+    <text x="205" y="105" font-size="13" text-anchor="middle" fill="#2457a6" font-weight="bold">entity</text>
+    <line x1="60" y1="100" x2="138" y2="100" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="55" y="104" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">in</text>
+    <line x1="272" y1="50" x2="350" y2="50" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="356" y="54" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">out</text>
+    <line x1="272" y1="100" x2="350" y2="100" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <line x1="350" y1="100" x2="274" y2="100" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="356" y="104" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">inout</text>
+    <line x1="272" y1="150" x2="350" y2="150" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <polyline points="300,150 300,165 255,165 255,152" fill="none" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="356" y="154" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">buffer</text>
+    <text x="210" y="192" font-size="11" text-anchor="middle" fill="#777" font-style="italic">buffer = output that can also be read inside (avoid it for synthesis)</text>
+  </g>
+</svg>

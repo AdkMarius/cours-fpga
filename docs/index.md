@@ -7,7 +7,7 @@ A beginner-friendly summary of the ESIEA module **"Conception de composants prog
 | # | Page | Status |
 |---|---|---|
 | 1 | [FPGA & VHDL introduction](01-fpga-intro.md) | ✅ |
-| 2 | VHDL basics: structure, concurrent statements, processes, simulation | ⏳ |
+| 2 | [VHDL basics: structure, concurrent statements, processes, simulation](02-vhdl-basics/index.md) | ✅ |
 | 3 | VHDL types | ⏳ |
 | 4 | Advanced: generics, generate, FSMs, synchronous design rules, VHDL-2008 | ⏳ |
 | 5 | GRAFCET | ⏳ |

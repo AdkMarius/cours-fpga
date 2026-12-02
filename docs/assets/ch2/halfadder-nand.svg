@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 276" width="650" height="276" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="650" height="276" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <rect x="70" y="15" width="360" height="225" rx="0" fill="#fafafa" stroke="#777" stroke-width="1" stroke-dasharray="5 4"/>
+    <text x="78" y="32" font-size="12" text-anchor="start" fill="#777" font-weight="bold">HALFADDER</text>
+    <polygon points="28,63 42,63 50,70 42,77 28,77" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="23" y="75" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">X</text>
+    <polygon points="28,183 42,183 50,190 42,197 28,197" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="23" y="195" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">Y</text>
+    <path d="M120,108.0 L148.0,108.0 A22.0,22.0 0 0 1 148.0,152.0 L120,152.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <circle cx="174.5" cy="130" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <text x="128" y="102.0" font-size="12" text-anchor="start" fill="#777">NANDA</text>
+    <path d="M230,48.0 L258.0,48.0 A22.0,22.0 0 0 1 258.0,92.0 L230,92.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <circle cx="284.5" cy="70" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <text x="238" y="42.0" font-size="12" text-anchor="start" fill="#777">NANDB</text>
+    <path d="M230,168.0 L258.0,168.0 A22.0,22.0 0 0 1 258.0,212.0 L230,212.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <circle cx="284.5" cy="190" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <text x="238" y="162.0" font-size="12" text-anchor="start" fill="#777">NANDC</text>
+    <path d="M340,108.0 L368.0,108.0 A22.0,22.0 0 0 1 368.0,152.0 L340,152.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <circle cx="394.5" cy="130" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <text x="348" y="102.0" font-size="12" text-anchor="start" fill="#777">NANDD</text>
+    <polyline points="50,70 95,70 95,115.3 120,122.66666666666667" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="95" cy="70" r="3.2" fill="#222"/>
+    <polyline points="95,70 200,70 200,55.3 230,62.666666666666664" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="50,190 105,190 105,144.7 120,137.33333333333334" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="105" cy="190" r="3.2" fill="#222"/>
+    <polyline points="105,190 200,190 200,204.7 230,197.33333333333334" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="179.0,130 205,130 205,84.7 230,77.33333333333333" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="205" cy="130" r="3.2" fill="#222"/>
+    <polyline points="205,130 205,175.3 230,182.66666666666666" fill="none" stroke="#222" stroke-width="1.6"/>
+    <text x="188" y="125" font-size="11" text-anchor="start" fill="#777">S3</text>
+    <polyline points="289.0,70 320,70 320,115.3 340,122.66666666666667" fill="none" stroke="#222" stroke-width="1.6"/>
+    <text x="296" y="64" font-size="11" text-anchor="start" fill="#777">S1</text>
+    <polyline points="289.0,190 320,190 320,144.7 340,137.33333333333334" fill="none" stroke="#222" stroke-width="1.6"/>
+    <text x="296" y="210" font-size="11" text-anchor="start" fill="#777">S2</text>
+    <polygon points="470,123 484,123 492,130 484,137 470,137" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="497" y="135" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">S</text>
+    <polyline points="399.0,130 470,130" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="185" cy="130" r="3.2" fill="#222"/>
+    <polyline points="185,130 185,228 470,228" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polygon points="470,221 484,221 492,228 484,235 470,235" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="497" y="233" font-size="13" text-anchor="start" fill="#2457a6" font-weight="bold">C</text>
+  </g>
+</svg>
