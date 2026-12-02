@@ -95,4 +95,11 @@ nav:
       - 5.2 Serial communication & UART: 05-de1soc/serial.md
       - 5.3 A UART in VHDL: 05-de1soc/uart-vhdl.md
       - Chapter summary: 05-de1soc/summary.md
+  - Tools:
+      - Overview: tools/index.md
+      - Installation: tools/install.md
+      - ModelSim: tools/modelsim.md
+      - Quartus Prime: tools/quartus.md
+  - All the exercises: exercises.md
+  - VHDL cheat sheet: cheatsheet.md
   - Glossary (FR ↔ EN): glossary.md

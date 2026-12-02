@@ -6,6 +6,7 @@ Terms in the order of the French alphabet. The chapter where each term first app
 |---|---|---|
 | affectation (simple) | (simple) assignment | `Y <= expression;` (ch. 2) |
 | affectation conditionnelle | conditional assignment | `Y <= a when cond else b;` gives a chain of muxes (ch. 2) |
+| affectation des broches | pin assignment | Linking each top-level port to a physical pin: Pin Planner or .qsf (ch. 5) |
 | affectation par défaut | default assignment | Value given at the top of a process to avoid latches (ch. 2) |
 | affectation sélective | selected assignment | `with S select Y <= …;` gives one mux (ch. 2) |
 | afficheur 7 segments | 7-segment display | 7 LED segments a…g; on the DE1-SoC they are active low (ch. 5) |
@@ -46,6 +47,7 @@ Terms in the order of the French alphabet. The chapter where each term first app
 | composant | component | An entity used inside another one (ch. 2) |
 | compteur asynchrone / synchrone | ripple / synchronous counter | Each stage clocked by the previous / all on the same clock (ch. 0) |
 | concaténation | concatenation | `&` joins bits/vectors (ch. 3) |
+| contrainte temporelle | timing constraint | Clock period given to the timing analyzer in an .sdc file (tools) |
 | conversion de type | type conversion / cast | `unsigned(x)`, `std_logic_vector(x)` (ch. 3) |
 | convertisseur USB-série | USB-serial converter | Links the PC's USB port to the UART lines TX/RX (ch. 5) |
 | débit en bauds | baud rate | Bits per second; 115200 baud = 8.68 µs per bit (ch. 5) |
@@ -57,6 +59,7 @@ Terms in the order of the French alphabet. The chapter where each term first app
 | émetteur / récepteur | transmitter / receiver | TX / RX side of a UART (ch. 5) |
 | encodeur prioritaire | priority encoder | Outputs the code of the highest active input (ch. 0) |
 | entité | entity | External interface (ports) of a VHDL design (ch. 2) |
+| entité de plus haut niveau | top-level entity | The entity that contains all the others; its ports are the FPGA pins (tools) |
 | erreur de trame | framing error | Stop bit read as '0': the byte is discarded (ch. 5) |
 | état courant / état futur | current state / next state | Content of the state register now / at the next edge (ch. 4) |
 | expression qualifiée | qualified expression | `type'(expr)` removes a type ambiguity (ch. 3) |
@@ -71,6 +74,7 @@ Terms in the order of the French alphabet. The chapter where each term first app
 | instructions concurrentes | concurrent statements | Statements that all run in parallel (ch. 2) |
 | instructions séquentielles | sequential statements | Statements read in order, inside a process (ch. 2) |
 | interrupteur à glissière | slide switch | SW on the DE1-SoC, not debounced (ch. 5) |
+| librairie de travail | working library (work) | Where ModelSim stores the compiled units: vlib work (tools) |
 | liste de sensibilité | sensitivity list | Signals that wake up a process (ch. 2) |
 | logigramme | logic diagram | Function drawn with gates (ch. 0) |
 | logique combinatoire | combinational logic | Output depends only on the current inputs (ch. 1) |
@@ -79,6 +83,7 @@ Terms in the order of the French alphabet. The chapter where each term first app
 | machine à états finis | finite state machine (FSM) | Sequential system described by states and transitions (ch. 4) |
 | machine de Moore / de Mealy | Moore / Mealy machine | Outputs depend on the state / on the state and inputs (ch. 4) |
 | maître-esclave | master-slave | Two latches with opposite enables = edge-triggered flip-flop (ch. 0) |
+| marge (slack) | slack | Time margin of a path; must be positive for setup and hold (tools) |
 | mémoire (simple / double port) | (single / dual-port) memory | RAM described with an array type (ch. 3) |
 | mémoire vive / morte | RAM / ROM | Read-write volatile / read-only non-volatile memory (ch. 0) |
 | métastabilité | metastability | Undefined flip-flop output when its input changes during setup/hold (ch. 5) |
@@ -96,6 +101,7 @@ Terms in the order of the French alphabet. The chapter where each term first app
 | reset asynchrone / synchrone | asynchronous / synchronous reset | Acts immediately / only on a clock edge (ch. 2) |
 | retenue | carry | Condition for a counter bit to toggle; carry of an addition (ch. 0) |
 | signal | signal | Internal wire of an architecture, assigned with `<=` (ch. 2) |
+| simulation pré-synthèse | pre-synthesis (functional) simulation | Simulation of the VHDL before synthesis, in ModelSim (tools) |
 | sous-type | subtype | Restricted version of a type, e.g. `integer range 0 to 255` (ch. 3) |
 | structurel | structural | Architecture style based on component instantiation (ch. 2) |
 | synchroniseur | synchronizer | Two flip-flops in series on an asynchronous input (ch. 5) |
