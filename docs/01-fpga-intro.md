@@ -2,11 +2,6 @@
 
 > Goal of this page: understand **what an FPGA is**, **why we use one**, **how it is built inside**, and **how we go from VHDL code to a working circuit**.
 
-!!! info "Module organisation (*Organisation du module*)"
-    - Lectures (*cours intégrés*): 6 sessions (9 h)
-    - Labs (*TP*): 12 sessions (18 h)
-    - Grading: exam + labs + mini-project (*mini-projet*)
-
 ---
 
 ## 1.1 Software vs hardware implementation
@@ -19,7 +14,7 @@ An **algorithm** (a recipe to compute something) can be run in two very differen
 | How? | Same general-purpose circuit, different program | A circuit built **for** this algorithm |
 | Parallelism | Limited by the number of cores | Many operations really happen **at the same time**, each with its own hardware |
 
-### Worked example: \( S = A x^2 + B y + C \)
+### Worked example: $S = A x^2 + B y + C$
 
 **In software**, a CPU has one ALU (*Arithmetic Logic Unit*) and some registers. It must do one operation per step:
 
@@ -57,10 +52,12 @@ flowchart LR
 
 → **3 cycles** instead of 7.
 
-!!! note "Where do CPUs, GPUs and FPGAs stand?"
-    - **CPU**: parallelism limited by the number of cores and the architecture.
-    - **GPU**: very high parallelism, ideal for the *same* operation repeated on huge amounts of data, but you don't control the hardware itself.
-    - **FPGA**: you design a specialised circuit where **many different processing tasks run in parallel**, with **precise control of the hardware**. Depending on the circuit and the available resources, dozens or even hundreds of hardware operations can run simultaneously.
+> [!NOTE]
+> **Where do CPUs, GPUs and FPGAs stand?**
+>
+> - **CPU**: parallelism limited by the number of cores and the architecture.
+> - **GPU**: very high parallelism, ideal for the *same* operation repeated on huge amounts of data, but you don't control the hardware itself.
+> - **FPGA**: you design a specialised circuit where **many different processing tasks run in parallel**, with **precise control of the hardware**. Depending on the circuit and the available resources, dozens or even hundreds of hardware operations can run simultaneously.
 
 ### Why not always use hardware? (*Contraintes et critères de choix*)
 
@@ -104,10 +101,10 @@ flowchart TD
     SPLD --> PAL
     SPLD --> GAL
     SPLD --> PLA
-    style CF fill:#ffd8a8
-    style FPGA fill:#ffd8a8
-    style CPLD fill:#ffd8a8
-    style SPLD fill:#ffd8a8
+    style CF fill:#ffd8a8,color:#000,stroke:#e8590c
+    style FPGA fill:#ffd8a8,color:#000,stroke:#e8590c
+    style CPLD fill:#ffd8a8,color:#000,stroke:#e8590c
+    style SPLD fill:#ffd8a8,color:#000,stroke:#e8590c
 ```
 
 *Left = fixed circuits (ASIC). Right (orange) = configurable circuits (PLD).*
@@ -127,18 +124,20 @@ flowchart TD
 
 - **PAL** (*Programmable Array Logic*): a **programmable AND matrix** (usually programmable only once) followed by a **fixed OR matrix**. It implements **sums of products**. Example:
 
-    \[
+    $$
     f_1 = x_1 x_2 \overline{x_3} + \overline{x_1} x_2 x_3 \qquad
     f_2 = \overline{x_1}\,\overline{x_2} + x_1 x_2 x_3
-    \]
+    $$
 
-    Each product term (\(x_1 x_2 \overline{x_3}\), …) is one AND gate, whose inputs are chosen by programming. The OR gates that add up the products are fixed.
+    Each product term ($x_1 x_2 \overline{x_3}$, …) is one AND gate, whose inputs are chosen by programming. The OR gates that add up the products are fixed.
 
 - **GAL** (*Generic Array Logic*): a **re-programmable PAL**.
 - **PLA** (*Programmable Logic Array*): **both** the AND and the OR matrices are programmable. It may be re-programmable depending on the technology.
 
-!!! tip "Reminder: sum of products"
-    Any Boolean function can be written as an OR of ANDs. That's why a "programmable AND matrix + OR matrix" can implement any function, as long as there are enough gates.
+> [!TIP]
+> **Reminder: sum of products**
+>
+> Any Boolean function can be written as an OR of ANDs. That's why a "programmable AND matrix + OR matrix" can implement any function, as long as there are enough gates.
 
 **CPLD — Complex PLD**
 
@@ -200,13 +199,13 @@ So **any** combinational function of N inputs fits in one N-input LUT. You just 
 
 Its equation is:
 
-\[
+$$
 Z = \overline{A}\cdot B + C\cdot D
-\]
+$$
 
 Its truth table (*table de vérité*):
 
-| A | B | C | D | \(\overline{A}B\) | \(CD\) | **Z** |
+| A | B | C | D | $\overline{A}B$ | $CD$ | **Z** |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 0 | 0 | 0 | 0 | 0 | 0 | **0** |
 | 0 | 0 | 0 | 1 | 0 | 0 | **0** |
@@ -235,12 +234,14 @@ A logic element puts together:
 - a **flip-flop (FF)** (*bascule*) to **memorise** the result on a clock edge (sequential logic),
 - a **multiplexer** that chooses whether the output is the **registered** value (FF) or the **direct** LUT value.
 
-!!! example "On our board: Cyclone V → ALM"
-    On the Cyclone V (Altera/Intel), the FPGA we use, logic blocks are called **ALMs** (*Adaptive Logic Modules*).
-
-    - An ALM contains, among other things, **LUTs, flip-flops, multiplexers and carry logic** (*logique de retenue*, for fast adders).
-    - In **normal mode**, the ALM's two LUTs can implement **two functions of up to 4 inputs each**, or **one function of up to 6 inputs**.
-    - More complex functions use **several ALMs**.
+> [!NOTE]
+> **On our board: Cyclone V → ALM**
+>
+> On the Cyclone V (Altera/Intel), the FPGA we use, logic blocks are called **ALMs** (*Adaptive Logic Modules*).
+>
+> - An ALM contains, among other things, **LUTs, flip-flops, multiplexers and carry logic** (*logique de retenue*, for fast adders).
+> - In **normal mode**, the ALM's two LUTs can implement **two functions of up to 4 inputs each**, or **one function of up to 6 inputs**.
+> - More complex functions use **several ALMs**.
 
 ### 1.4.2 Memory blocks (*blocs mémoires*)
 
@@ -381,12 +382,14 @@ flowchart LR
     N -- "mapping, place & route" --> F["FPGA resources"]
 ```
 
-!!! tip "Why learn HDL even if HLS exists?"
-    Real FPGA projects often mix hand-written HDL blocks with HLS-generated blocks. Knowing hardware design principles helps you:
-
-    - understand what the generated blocks do,
-    - find bugs,
-    - improve performance and resource usage.
+> [!TIP]
+> **Why learn HDL even if HLS exists?**
+>
+> Real FPGA projects often mix hand-written HDL blocks with HLS-generated blocks. Knowing hardware design principles helps you:
+>
+> - understand what the generated blocks do,
+> - find bugs,
+> - improve performance and resource usage.
 
 ---
 
@@ -396,8 +399,10 @@ flowchart LR
 - **VHSIC** = *Very High Speed Integrated Circuit*
 - VHDL describes the **structure** and the **behaviour** of a digital circuit.
 
-!!! warning "VHDL is not a programming language"
-    You are not writing instructions for a processor to run one after another. You are **describing a circuit**. All the "lines" of your description exist **at the same time** as physical hardware.
+> [!WARNING]
+> **VHDL is not a programming language**
+>
+> You are not writing instructions for a processor to run one after another. You are **describing a circuit**. All the "lines" of your description exist **at the same time** as physical hardware.
 
 As a **standardised** language, VHDL gives you:
 
@@ -456,8 +461,10 @@ flowchart TD
 | **Place & route** (*placement et routage*) | Each piece of the synthesized circuit is **placed** on a physical block of the FPGA and the **connections** between blocks are made. This can be **slow** for big designs |
 | **Programming** | The resulting circuit (bitstream) is **loaded onto the FPGA** |
 
-!!! warning "Why simulation matters"
-    This flow is **much slower than compiling software**. You must check that your VHDL works **as early as possible**, which is the job of **simulation**.
+> [!WARNING]
+> **Why simulation matters**
+>
+> This flow is **much slower than compiling software**. You must check that your VHDL works **as early as possible**, which is the job of **simulation**.
 
 ### The three kinds of simulation
 
@@ -507,15 +514,17 @@ Truth table of the mux:
 
 *(x = "don't care": the value doesn't matter.)*
 
-\[
+$$
 Y = \overline{SEL}\cdot A + SEL \cdot B
-\]
+$$
 
 ▶ Runnable version in the repo: `code/ch1/mux2/` (`mux2.vhd`, `mux2_tb.vhd`, `simu.do`). Open ModelSim in that folder and type `do simu.do`.
 
-!!! success "Verification methods used in this module"
-    - Mainly **pre-synthesis simulation** (ModelSim), to catch **functional** bugs early.
-    - **Timing constraints** are checked after place & route with the **STA tool** (Quartus Timing Analyzer).
+> [!TIP]
+> **Verification methods used in this module**
+>
+> - Mainly **pre-synthesis simulation** (ModelSim), to catch **functional** bugs early.
+> - **Timing constraints** are checked after place & route with the **STA tool** (Quartus Timing Analyzer).
 
 ---
 
@@ -561,26 +570,54 @@ flowchart LR
 
 ## ✅ Check yourself
 
-??? question "1. Why does the hardware version of \(S = Ax^2 + By + C\) need fewer cycles than the software version?"
-    Because each operation has its **own** hardware (multipliers, adders). Independent operations (`A·x` and `B·y`) run **in parallel**. The CPU must push everything through **one** ALU, one step at a time.
+<details markdown>
+<summary><b>1. Why does the hardware version of S = A·x² + B·y + C need fewer cycles than the software version?</b></summary>
 
-??? question "2. What is a LUT, and how many bits does a 4-input LUT store?"
-    A **LookUp Table**: a tiny memory holding the truth table of a function. The inputs form the address. A 4-input LUT has \(2^4 = 16\) addresses, so it stores **16 bits**, which is enough for **any** 4-input Boolean function.
+Because each operation has its **own** hardware (multipliers, adders). Independent operations (`A·x` and `B·y`) run **in parallel**. The CPU must push everything through **one** ALU, one step at a time.
 
-??? question "3. What happens to an SRAM-based FPGA's configuration when you unplug the board?"
-    It is **lost** (SRAM is volatile). The bitstream must be reloaded at power-up, usually from an **external non-volatile memory** (Flash).
+</details>
 
-??? question "4. PAL vs PLA: which matrices are programmable?"
-    - **PAL**: AND matrix programmable, OR matrix **fixed**.
-    - **PLA**: **both** AND and OR programmable.
-    - **GAL**: a re-programmable PAL.
+<details markdown>
+<summary><b>2. What is a LUT, and how many bits does a 4-input LUT store?</b></summary>
 
-??? question "5. Give two FPGA advantages over an ASIC, and one disadvantage."
-    - **Advantages**: reconfigurable after fabrication, fast prototyping, low initial cost, shorter time-to-market.
-    - **Disadvantages**: lower performance/energy efficiency, limited resources, high unit cost in large volumes.
+A **LookUp Table**: a tiny memory holding the truth table of a function. The inputs form the address. A 4-input LUT has $2^4 = 16$ addresses, so it stores **16 bits**, which is enough for **any** 4-input Boolean function.
 
-??? question "6. Is `wait for 10 ns;` synthesizable? Where is it used?"
-    **No.** It belongs to *modelling VHDL*. It's used in **testbenches** to create stimuli over time.
+</details>
 
-??? question "7. Which simulation takes real propagation delays into account?"
-    The **post-place & route** simulation, used together with static timing analysis (**STA**).
+<details markdown>
+<summary><b>3. What happens to an SRAM-based FPGA's configuration when you unplug the board?</b></summary>
+
+It is **lost** (SRAM is volatile). The bitstream must be reloaded at power-up, usually from an **external non-volatile memory** (Flash).
+
+</details>
+
+<details markdown>
+<summary><b>4. PAL vs PLA: which matrices are programmable?</b></summary>
+
+- **PAL**: AND matrix programmable, OR matrix **fixed**.
+- **PLA**: **both** AND and OR programmable.
+- **GAL**: a re-programmable PAL.
+
+</details>
+
+<details markdown>
+<summary><b>5. Give two FPGA advantages over an ASIC, and one disadvantage.</b></summary>
+
+- **Advantages**: reconfigurable after fabrication, fast prototyping, low initial cost, shorter time-to-market.
+- **Disadvantages**: lower performance/energy efficiency, limited resources, high unit cost in large volumes.
+
+</details>
+
+<details markdown>
+<summary><b>6. Is `wait for 10 ns;` synthesizable? Where is it used?</b></summary>
+
+**No.** It belongs to *modelling VHDL*. It's used in **testbenches** to create stimuli over time.
+
+</details>
+
+<details markdown>
+<summary><b>7. Which simulation takes real propagation delays into account?</b></summary>
+
+The **post-place & route** simulation, used together with static timing analysis (**STA**).
+
+</details>

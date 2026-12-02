@@ -28,6 +28,7 @@ theme:
 
 markdown_extensions:
   - admonition
+  - github-callouts   # renders GitHub "> [!NOTE]" alerts as admonitions
   - attr_list
   - md_in_html
   - tables
