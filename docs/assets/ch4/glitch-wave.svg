@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 306" width="780" height="306" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="780" height="306" fill="#ffffff"/>
+  <g transform="translate(10,8)">
+    <text x="380.0" y="20" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">a = b = 1, s goes 1 → 0 (each gate delay = 2 ns)</text>
+    <text x="80" y="51.0" font-size="13" text-anchor="end" fill="#222" font-weight="bold">s</text>
+    <line x1="90" y1="62" x2="740" y2="62" stroke="#eee" stroke-width="1"/>
+    <line x1="90.0" y1="38" x2="415.0" y2="38" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="415.0" y1="56" x2="740.0" y2="56" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="415.0" y1="38" x2="415.0" y2="56" stroke="#2e7d32" stroke-width="1.8"/>
+    <text x="80" y="89.0" font-size="13" text-anchor="end" fill="#222" font-weight="bold">s̄</text>
+    <line x1="90" y1="100" x2="740" y2="100" stroke="#eee" stroke-width="1"/>
+    <line x1="90.0" y1="94" x2="447.5" y2="94" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="447.5" y1="76" x2="740.0" y2="76" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="447.5" y1="76" x2="447.5" y2="94" stroke="#2e7d32" stroke-width="1.8"/>
+    <text x="80" y="127.0" font-size="13" text-anchor="end" fill="#222" font-weight="bold">c = a·s̄</text>
+    <line x1="90" y1="138" x2="740" y2="138" stroke="#eee" stroke-width="1"/>
+    <line x1="90.0" y1="132" x2="480.0" y2="132" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="480.0" y1="114" x2="740.0" y2="114" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="480.0" y1="114" x2="480.0" y2="132" stroke="#2e7d32" stroke-width="1.8"/>
+    <text x="80" y="165.0" font-size="13" text-anchor="end" fill="#222" font-weight="bold">d = s·b</text>
+    <line x1="90" y1="176" x2="740" y2="176" stroke="#eee" stroke-width="1"/>
+    <line x1="90.0" y1="152" x2="447.5" y2="152" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="447.5" y1="170" x2="740.0" y2="170" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="447.5" y1="152" x2="447.5" y2="170" stroke="#2e7d32" stroke-width="1.8"/>
+    <text x="80" y="203.0" font-size="13" text-anchor="end" fill="#222" font-weight="bold">y = c + d</text>
+    <line x1="90" y1="214" x2="740" y2="214" stroke="#eee" stroke-width="1"/>
+    <line x1="90.0" y1="190" x2="480.0" y2="190" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="480.0" y1="208" x2="512.5" y2="208" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="512.5" y1="190" x2="740.0" y2="190" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="480.0" y1="190" x2="480.0" y2="208" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="512.5" y1="190" x2="512.5" y2="208" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="90" y1="222" x2="740" y2="222" stroke="#777" stroke-width="1"/>
+    <line x1="480.0" y1="30" x2="480.0" y2="222" stroke="#d32f2f" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="480.0" y="252" font-size="11" text-anchor="middle" fill="#d32f2f" font-weight="bold">glitch</text>
+    <text x="380.0" y="270" font-size="12" text-anchor="middle" fill="#777" font-style="italic">y should stay 1, but for 2 ns d is already 0 while c is not yet 1</text>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 191" width="690" height="191" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="690" height="191" fill="#ffffff"/>
+  <g transform="translate(60,8)">
+    <text x="140" y="14" font-size="13" text-anchor="middle" fill="#c62828" font-weight="bold">❌ combinational loop</text>
+    <polygon points="18,73 32,73 40,80 32,87 18,87" fill="#e8f0ff" stroke="#2457a6" stroke-width="1.4"/>
+    <text x="13" y="85" font-size="13" text-anchor="end" fill="#2457a6" font-weight="bold">A</text>
+    <path d="M80,48.0 L108.0,48.0 A22.0,22.0 0 0 1 108.0,92.0 L80,92.0 Z" fill="#d7e8f7" stroke="#222" stroke-width="1.6"/>
+    <circle cx="75.5" cy="77.33333333333333" r="4.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <polyline points="40,80 60,80 60,58.3 80,62.666666666666664" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="130.0,70 190,70" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="170" cy="70" r="3.2" fill="#222"/>
+    <polyline points="170,70 170,120 65,120 65,84.7 71,84.7" fill="none" stroke="#c62828" stroke-width="2"/>
+    <text x="195" y="64" font-size="13" text-anchor="start" fill="#777" font-weight="bold">V</text>
+    <text x="140" y="165" font-size="11" text-anchor="middle" fill="#777" font-style="italic">V &lt;= (not V) and A   →   oscillates when A = 1</text>
+    <text x="430" y="14" font-size="13" text-anchor="middle" fill="#2e7d32" font-weight="bold">✅ loop broken by a register</text>
+    <rect x="330" y="45" width="50" height="50" rx="0" fill="#d7e8f7" stroke="#2457a6" stroke-width="1.8"/>
+    <text x="355.0" y="75.0" font-size="14" text-anchor="middle" fill="#2457a6" font-weight="bold">+1</text>
+    <rect x="420" y="45" width="60" height="70" rx="0" fill="#ffe1c4" stroke="#b35c00" stroke-width="1.8"/>
+    <text x="428" y="69" font-size="13" text-anchor="start" fill="#b35c00" font-weight="bold">D</text>
+    <text x="472" y="69" font-size="13" text-anchor="end" fill="#b35c00" font-weight="bold">Q</text>
+    <polyline points="420,94 430,101 420,108" fill="none" stroke="#b35c00" stroke-width="1.6"/>
+    <text x="434" y="105" font-size="11" text-anchor="start" fill="#b35c00">CLK</text>
+    <text x="450.0" y="37" font-size="12" text-anchor="middle" fill="#777" font-weight="bold">COUNT</text>
+    <polyline points="380,70 400,70 400,65 420,65" fill="none" stroke="#222" stroke-width="1.6"/>
+    <polyline points="480,65 520,65" fill="none" stroke="#222" stroke-width="1.6"/>
+    <circle cx="505" cy="65" r="3.2" fill="#222"/>
+    <polyline points="505,65 505,135 315,135 315,70 330,70" fill="none" stroke="#2e7d32" stroke-width="2"/>
+    <text x="430" y="165" font-size="11" text-anchor="middle" fill="#777" font-style="italic">COUNT &lt;= COUNT + 1 inside rising_edge: OK</text>
+  </g>
+</svg>

@@ -75,4 +75,11 @@ nav:
       - 3.4 Your own types: 03-types/custom-types.md
       - 3.5 Arrays & memories: 03-types/arrays-memory.md
       - Chapter summary: 03-types/summary.md
+  - 4. Advanced VHDL:
+      - Overview: 04-advanced/index.md
+      - 4.1 Generics & generate: 04-advanced/generics-generate.md
+      - 4.2 State machines (FSM): 04-advanced/fsm.md
+      - 4.3 Rules for synchronous designs: 04-advanced/sync-design-rules.md
+      - 4.4 VHDL-2008: 04-advanced/vhdl-2008.md
+      - Chapter summary: 04-advanced/summary.md
   - Glossary (FR ↔ EN): glossary.md

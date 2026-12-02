@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 250" width="780" height="250" font-family="Helvetica, Arial, sans-serif">
+  
+  <rect width="780" height="250" fill="#ffffff"/>
+  <g transform="translate(10,8)">
+    <text x="380.0" y="20" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Modulo-4 counter: the state is stored in 2 flip-flops (QB, QA)</text>
+    <text x="80" y="51.0" font-size="13" text-anchor="end" fill="#222" font-weight="bold">H</text>
+    <line x1="90" y1="62" x2="740" y2="62" stroke="#eee" stroke-width="1"/>
+    <polyline points="90.0,56 136.42857142857144,56 136.42857142857144,38 182.85714285714286,38 182.85714285714286,56 229.2857142857143,56 229.2857142857143,38 275.7142857142857,38 275.7142857142857,56 322.14285714285717,56 322.14285714285717,38 368.5714285714286,38 368.5714285714286,56 415.0,56 415.0,38 461.42857142857144,38 461.42857142857144,56 507.8571428571429,56 507.8571428571429,38 554.2857142857143,38 554.2857142857143,56 600.7142857142858,56 600.7142857142858,38 647.1428571428572,38 647.1428571428572,56 693.5714285714287,56 693.5714285714287,38 740.0,38" fill="none" stroke="#2457a6" stroke-width="1.8"/>
+    <text x="80" y="89.0" font-size="13" text-anchor="end" fill="#222" font-weight="bold">QA</text>
+    <line x1="90" y1="100" x2="740" y2="100" stroke="#eee" stroke-width="1"/>
+    <line x1="90.0" y1="94" x2="136.42857142857144" y2="94" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="136.42857142857144" y1="76" x2="229.2857142857143" y2="76" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="229.2857142857143" y1="94" x2="322.14285714285717" y2="94" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="322.14285714285717" y1="76" x2="415.0" y2="76" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="415.0" y1="94" x2="507.8571428571429" y2="94" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="507.8571428571429" y1="76" x2="600.7142857142858" y2="76" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="600.7142857142858" y1="94" x2="740.0" y2="94" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="136.42857142857144" y1="76" x2="136.42857142857144" y2="94" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="229.2857142857143" y1="76" x2="229.2857142857143" y2="94" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="322.14285714285717" y1="76" x2="322.14285714285717" y2="94" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="415.0" y1="76" x2="415.0" y2="94" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="507.8571428571429" y1="76" x2="507.8571428571429" y2="94" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="600.7142857142858" y1="76" x2="600.7142857142858" y2="94" stroke="#2e7d32" stroke-width="1.8"/>
+    <text x="80" y="127.0" font-size="13" text-anchor="end" fill="#222" font-weight="bold">QB</text>
+    <line x1="90" y1="138" x2="740" y2="138" stroke="#eee" stroke-width="1"/>
+    <line x1="90.0" y1="132" x2="136.42857142857144" y2="132" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="136.42857142857144" y1="132" x2="229.2857142857143" y2="132" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="229.2857142857143" y1="114" x2="322.14285714285717" y2="114" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="322.14285714285717" y1="114" x2="415.0" y2="114" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="415.0" y1="132" x2="507.8571428571429" y2="132" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="507.8571428571429" y1="132" x2="600.7142857142858" y2="132" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="600.7142857142858" y1="114" x2="740.0" y2="114" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="229.2857142857143" y1="114" x2="229.2857142857143" y2="132" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="415.0" y1="114" x2="415.0" y2="132" stroke="#2e7d32" stroke-width="1.8"/>
+    <line x1="600.7142857142858" y1="114" x2="600.7142857142858" y2="132" stroke="#2e7d32" stroke-width="1.8"/>
+    <text x="80" y="165.0" font-size="13" text-anchor="end" fill="#222" font-weight="bold">QB QA</text>
+    <line x1="90" y1="176" x2="740" y2="176" stroke="#eee" stroke-width="1"/>
+    <polygon points="93.0,152 133.42857142857144,152 136.42857142857144,161.0 133.42857142857144,170 93.0,170 90.0,161.0" fill="#eef3ea" stroke="#2e7d32" stroke-width="1.4"/>
+    <text x="113.21428571428572" y="165.0" font-size="11" text-anchor="middle" fill="#222">00</text>
+    <polygon points="139.42857142857144,152 226.2857142857143,152 229.2857142857143,161.0 226.2857142857143,170 139.42857142857144,170 136.42857142857144,161.0" fill="#eef3ea" stroke="#2e7d32" stroke-width="1.4"/>
+    <text x="182.8571428571429" y="165.0" font-size="11" text-anchor="middle" fill="#222">01</text>
+    <polygon points="232.2857142857143,152 319.14285714285717,152 322.14285714285717,161.0 319.14285714285717,170 232.2857142857143,170 229.2857142857143,161.0" fill="#eef3ea" stroke="#2e7d32" stroke-width="1.4"/>
+    <text x="275.7142857142857" y="165.0" font-size="11" text-anchor="middle" fill="#222">10</text>
+    <polygon points="325.14285714285717,152 412.0,152 415.0,161.0 412.0,170 325.14285714285717,170 322.14285714285717,161.0" fill="#eef3ea" stroke="#2e7d32" stroke-width="1.4"/>
+    <text x="368.57142857142856" y="165.0" font-size="11" text-anchor="middle" fill="#222">11</text>
+    <polygon points="418.0,152 504.8571428571429,152 507.8571428571429,161.0 504.8571428571429,170 418.0,170 415.0,161.0" fill="#eef3ea" stroke="#2e7d32" stroke-width="1.4"/>
+    <text x="461.42857142857144" y="165.0" font-size="11" text-anchor="middle" fill="#222">00</text>
+    <polygon points="510.8571428571429,152 597.7142857142858,152 600.7142857142858,161.0 597.7142857142858,170 510.8571428571429,170 507.8571428571429,161.0" fill="#eef3ea" stroke="#2e7d32" stroke-width="1.4"/>
+    <text x="554.2857142857143" y="165.0" font-size="11" text-anchor="middle" fill="#222">01</text>
+    <polygon points="603.7142857142858,152 737.0,152 740.0,161.0 737.0,170 603.7142857142858,170 600.7142857142858,161.0" fill="#eef3ea" stroke="#2e7d32" stroke-width="1.4"/>
+    <text x="670.3571428571429" y="165.0" font-size="11" text-anchor="middle" fill="#222">10</text>
+    <line x1="90" y1="184" x2="740" y2="184" stroke="#777" stroke-width="1"/>
+    <text x="380.0" y="214" font-size="12" text-anchor="middle" fill="#777" font-style="italic">each rising edge moves to the next state: 00 → 01 → 10 → 11 → 00 …</text>
+  </g>
+</svg>
